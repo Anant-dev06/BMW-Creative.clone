@@ -1,31 +1,32 @@
 const imgs = document.querySelectorAll(".img-b");
+if (window.innerWidth > 700) {
+    imgs.forEach((img) => {
 
-imgs.forEach((img) => {
+        const overlay = img.querySelector(".over-b");
+        const border = img.querySelector(".bdr-b");
 
-    const overlay = img.querySelector(".over-b");
-    const border = img.querySelector(".bdr-b");
+        img.addEventListener("mouseenter", () => {
 
-    img.addEventListener("mouseenter", () => {
+            overlay.style.height = "20dvh";
+            overlay.style.transition = "0.6s ease";
 
-        overlay.style.height = "20dvh";
-        overlay.style.transition = "0.6s ease";
+            border.style.backgroundColor = "blue";
+            border.style.marginTop = "5dvh";
+            border.style.transition = "0.6s ease";
 
-        border.style.backgroundColor = "blue";
-        border.style.marginTop = "5dvh";
-        border.style.transition = "0.6s ease";
+        });
+
+        img.addEventListener("mouseleave", () => {
+
+            overlay.style.height = "15dvh";
+
+            border.style.backgroundColor = "rgb(95,106,106)";
+            border.style.marginTop = "2dvh";
+
+        });
 
     });
-
-    img.addEventListener("mouseleave", () => {
-
-        overlay.style.height = "15dvh";
-
-        border.style.backgroundColor = "rgb(95,106,106)";
-        border.style.marginTop = "2dvh";
-
-    });
-
-});
+}
 
 const open = document.querySelector("#menu");
 const close = document.querySelector("#menu-close");

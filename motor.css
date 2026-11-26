@@ -225,15 +225,24 @@ body {
     color: aliceblue;
 }
 
+#mtr-txt {
+    display: none;
+}
+
+#bg-txt {
+    display: block;
+    font-size: 5vh;
+    margin-bottom: 2vh;
+}
+
 #hero-content h1 {
     font-size: 7vh;
     margin-bottom: 2vh;
 }
 
-#hero-content h2 {
-    font-size: 6vh;
-    margin-bottom: 3vh;
-}
+/* #bg-txt {
+    display: none;
+} */
 
 #hero-content button {
     width: 14vw;
@@ -370,7 +379,7 @@ body {
     position: relative;
     height: 100%;
     width: 49.5%;
-    background-image: url(IMG-2.webp);
+    background-image: url(resources/img2.jpg);
     background-position: center;
     background-size: cover;
 }
@@ -610,7 +619,7 @@ body {
     position: relative;
     height: 100%;
     width: 49.5%;
-    background-image: url(bmw-concept-rr.webp);
+    background-image: url(resources/img8.jpg);
     background-position: center;
     background-size: cover;
 }
@@ -948,4 +957,935 @@ body {
     font-weight: 100;
 }
 
-@media (max-width: 700px) {}
+
+
+
+
+
+
+@media (max-width: 700px) {
+    #nav-bar {
+        height: fit-content;
+        width: 100%;
+        background-color: aliceblue;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: black;
+    }
+
+    #nav-content {
+        height: 10dvh;
+        width: 100%;
+        background-color: aliceblue;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        color: black;
+        z-index: 300;
+    }
+
+    #nav-links {
+        height: 93dvh;
+        width: 100%;
+        background-color: transparent;
+        z-index: 100;
+        position: absolute;
+        top: 9%;
+    }
+
+    #lnk-box {
+        height: 30dvh;
+        width: 100%;
+        background-color: aliceblue;
+        z-index: 150;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        opacity: 0;
+        /* transform: translateY(-400px); */
+    }
+
+    #box-a {
+        width: fit-content;
+        height: 30%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        font-size: 25px;
+        position: absolute;
+        top: 15%;
+        left: 5%;
+    }
+
+    #box-a a {
+        text-decoration: none;
+        color: black;
+    }
+
+    #box-btm {
+        height: 10dvh;
+        width: 55%;
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        position: absolute;
+        bottom: 0%;
+        right: 2%;
+    }
+
+    #box-btm p {
+        font-size: x-large;
+        font-weight: 900;
+        padding-bottom: 10px;
+        border-bottom: 4px solid black;
+        word-spacing: -1px;
+    }
+
+    #left-nav {
+        height: 9vh;
+        width: 30dvw;
+        /* background-color: #f56969; */
+        margin-left: 2dvw;
+        display: flex;
+        gap: 25px;
+        z-index: 200;
+        background-color: aliceblue;
+    }
+
+    #sbox {
+        display: none;
+        background-color: rgb(238, 240, 242);
+        height: 6dvh;
+        width: 50%;
+        margin-top: 2dvh;
+        align-items: center;
+        outline: 2px solid rgb(248, 138, 83);
+    }
+
+    .srbox {
+        background-color: rgb(238, 240, 242);
+        font-weight: 300;
+    }
+
+    #ssrc {
+        font-weight: 400;
+        background-color: rgb(238, 240, 242);
+    }
+
+    #sbox input {
+        padding-left: 3px;
+        font-size: x-large;
+        font-weight: 400;
+        border: 0px;
+        height: 6dvh;
+        width: 89%;
+        outline: 0px;
+    }
+
+
+    #left-nav i {
+        align-self: center;
+        font-size: x-large;
+        font-weight: 700;
+    }
+
+    #left-nav i:hover {
+        color: cornflowerblue;
+    }
+
+    #menu {
+        font-size: 32px;
+        cursor: pointer;
+        z-index: 1001;
+        position: relative;
+    }
+
+    #menu-close {
+        display: none;
+        font-size: 32px;
+        cursor: pointer;
+        z-index: 1001;
+        position: relative;
+    }
+
+
+    #right-nav {
+        height: 9vh;
+        width: 40%;
+        /* background-color: aquamarine; */
+        margin-right: 2dvw;
+        display: flex;
+        z-index: 200;
+        background-color: aliceblue;
+        margin-top: 5px;
+    }
+
+    #right-nav img {
+        align-self: center;
+        height: 6dvh;
+        width: auto;
+        margin-right: 1px;
+    }
+
+    #right-nav h1 {
+        align-self: center;
+        font-size: x-large;
+        font-weight: x-bolder;
+        text-decoration: double;
+        letter-spacing: 2px;
+        line-height: 80%;
+    }
+
+    #hero {
+        height: 90dvh;
+        width: 100%;
+        /* background-color: bisque; */
+        background-image: url(resources/motorrad-hero-img.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+    #hero-over {
+        position: relative;
+        height: 100%;
+        width: 100%;
+        /* background-color: chartreuse; */
+        margin-left: 2vw;
+    }
+
+    #hero-content {
+        position: absolute;
+        top: 10%;
+        /* background-color: blue; */
+        align-self: center;
+        height: fit-content;
+        color: aliceblue;
+        width: 100%;
+    }
+
+    #hero-content h1 {
+        font-size: 4vh;
+        margin-bottom: 2vh;
+    }
+
+    #mtr-txt {
+        display: block;
+        font-size: 3vh;
+    }
+
+    #bg-txt {
+        display: none;
+    }
+
+    /* #hero-content h2 {
+        font-size: 6vh;
+        margin-bottom: 3vh;
+    } */
+
+    #hero-content button {
+        margin-top: 20px;
+        width: 30dvw;
+        height: 5vh;
+        font-size: small;
+        border: 2px solid transparent;
+        background-color: rgb(243, 244, 246);
+        padding: 10px;
+        color: black;
+        font-weight: 600;
+        text-indent: 2%;
+    }
+
+    #hero-content button:hover {
+        visibility: visible;
+        backdrop-filter: blur(10px);
+        background-color: rgb(32, 32, 244);
+        color: white;
+    }
+
+    #lower-panel {
+        display: none;
+    }
+
+    #panel-content {
+        display: none;
+    }
+
+    #main {
+        height: 100vh;
+        width: 100%;
+        /* background-color: darkcyan; */
+        margin-top: 1dvh;
+    }
+
+    #main-content {
+        display: flex;
+    }
+
+    #main-nav {
+        height: 5dvh;
+        width: 95%;
+        /* background-color: cornflowerblue; */
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-self: center;
+        justify-content: center;
+        margin-left: 1dvw;
+        margin-top: 8dvh;
+        margin-bottom: 6dvh;
+        gap: 20px;
+
+    }
+
+    #main-nav a {
+        font-size: 15px;
+        font-weight: 600;
+        /* font-weight: 300; */
+    }
+
+    #main-nav a:hover {
+        font-weight: bold;
+        color: #0062FF;
+    }
+
+    #product {
+        height: fit-content;
+        width: 97vw;
+        justify-self: center;
+        /* background-color: bisque; */
+    }
+
+    #p1 {
+        height: 100%;
+        width: 100%;
+        /* background-color: coral; */
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        /* justify-content: space-between; */
+    }
+
+    #img1 {
+        position: relative;
+        height: 45%;
+        width: 100%;
+        background-image: url(IMG-1.jpg);
+        background-position: center;
+        background-size: cover;
+        overflow: hidden;
+        margin-top: 30px;
+    }
+
+    #over1 {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        position: absolute;
+        bottom: 1;
+        height: 15dvh;
+        width: 100%;
+        background-color: rgba(28, 27, 27, 0.364);
+        color: white;
+    }
+
+    #over1-item {
+        width: 95%;
+        justify-self: center;
+    }
+
+    #over1-item h2 {
+        margin-top: 2dvh;
+    }
+
+    #over1-item h3 {
+        margin-top: 1dvh;
+    }
+
+    #bdr1 {
+        margin-top: 2dvh;
+        height: 1dvh;
+        background-color: rgb(95, 106, 106);
+    }
+
+
+    #img2 {
+        position: relative;
+        height: 40%;
+        width: 100%;
+        background-image: url(resources/img2.jpg);
+        background-position: left;
+        background-size: cover;
+        overflow: hidden;
+        margin-bottom: 10px;
+    }
+
+    #over2 {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        position: absolute;
+        bottom: 0%;
+        height: 12dvh;
+        width: 100%;
+        background-color: rgba(28, 27, 27, 0.364);
+        color: white;
+    }
+
+    #over2-item {
+        width: 95%;
+        justify-self: center;
+    }
+
+    #over2-item h2 {
+        margin-top: 2dvh;
+    }
+
+    #over2-item h3 {
+        margin-top: 1dvh;
+    }
+
+    #bdr2 {
+        margin-top: 2vh;
+        height: 1dvh;
+        background-color: rgb(95, 106, 106);
+    }
+
+    #p2 {
+        height: fit-content;
+        width: 100%;
+        margin-top: 2vh;
+        /* background-color: deeppink; */
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    #img3 {
+        position: relative;
+        height: 38dvh;
+        width: 100%;
+        background-image: url(m-1000-rr.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+    #over3 {
+        position: absolute;
+        bottom: 0%;
+        height: 15dvh;
+        width: 100%;
+        background-color: rgba(28, 27, 27, 0.364);
+        color: white;
+    }
+
+    #over3-item {
+        width: 95%;
+        justify-self: center;
+    }
+
+    #over3-item h2 {
+        margin-top: 2dvh;
+    }
+
+    #over3-item h3 {
+        margin-top: 1dvh;
+    }
+
+    #bdr3 {
+        margin-top: 4vh;
+        height: 1dvh;
+        background-color: rgb(95, 106, 106);
+    }
+
+    #img4 {
+        position: relative;
+        height: 38dvh;
+        width: 100%;
+        background-image: url(bmw-boxer.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+    #over4 {
+        position: absolute;
+        bottom: 0%;
+        height: 15dvh;
+        width: 100%;
+        background-color: rgba(28, 27, 27, 0.364);
+        color: white;
+    }
+
+    #over4-item {
+        width: 95%;
+        justify-self: center;
+    }
+
+    #over4-item h2 {
+        margin-top: 2dvh;
+    }
+
+    #over4-item h3 {
+        margin-top: 1dvh;
+    }
+
+    #bdr4 {
+        margin-top: 4vh;
+        height: 1dvh;
+        background-color: rgb(95, 106, 106);
+    }
+
+    #img5 {
+        position: relative;
+        height: 38dvh;
+        width: 100%;
+        background-image: url(bmw-gs1250.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+    #over5 {
+        position: absolute;
+        bottom: 0%;
+        height: 15dvh;
+        width: 100%;
+        background-color: rgba(28, 27, 27, 0.364);
+        color: white;
+    }
+
+    #over5-item {
+        width: 95%;
+        justify-self: center;
+    }
+
+    #over5-item h2 {
+        margin-top: 2dvh;
+    }
+
+    #over5-item h3 {
+        margin-top: 1dvh;
+    }
+
+    #bdr5 {
+        margin-top: 4vh;
+        height: 1dvh;
+        background-color: rgb(95, 106, 106);
+    }
+
+    #img6 {
+        position: relative;
+        height: 38dvh;
+        width: 100%;
+        background-image: url(r-1300-gs2.webp);
+        background-position: center;
+        background-size: cover;
+    }
+
+    #over6 {
+        position: absolute;
+        bottom: 0%;
+        height: 15dvh;
+        width: 100%;
+        background-color: rgba(28, 27, 27, 0.364);
+        color: white;
+    }
+
+    #over6-item {
+        width: 95%;
+        justify-self: center;
+    }
+
+    #over6-item h2 {
+        margin-top: 2dvh;
+    }
+
+    #over6-item h3 {
+        margin-top: 1dvh;
+    }
+
+    #bdr6 {
+        margin-top: 4vh;
+        height: 1dvh;
+        background-color: rgb(95, 106, 106);
+    }
+
+    #p3 {
+        height: fit-content;
+        width: 100%;
+        margin-top: 2vh;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: space-between;
+    }
+
+    #img7 {
+        position: relative;
+        height: 40dvh;
+        width: 100%;
+        background-image: url(m-1000-xr.webp);
+        background-position: center;
+        background-size: cover;
+    }
+
+    #over7 {
+        position: absolute;
+        bottom: 0%;
+        height: 15dvh;
+        width: 100%;
+        background-color: rgba(28, 27, 27, 0.364);
+        color: white;
+    }
+
+    #over7-item {
+        width: 95%;
+        justify-self: center;
+    }
+
+    #over7-item h2 {
+        margin-top: 2dvh;
+    }
+
+    #over7-item h3 {
+        margin-top: 1dvh;
+    }
+
+    #bdr7 {
+        margin-top: 4vh;
+        height: 1dvh;
+        background-color: rgb(95, 106, 106);
+    }
+
+    #img8 {
+        position: relative;
+        height: 40dvh;
+        width: 100%;
+        background-image: url(resources/img8.jpg);
+        background-position: bottom;
+        background-size: cover;
+    }
+
+    #over8 {
+        position: absolute;
+        bottom: 0%;
+        height: 15dvh;
+        width: 100%;
+        background-color: rgba(28, 27, 27, 0.364);
+        color: white;
+    }
+
+    #over8-item {
+        width: 95%;
+        justify-self: center;
+    }
+
+    #over8-item h2 {
+        margin-top: 2dvh;
+    }
+
+    #over8-item h3 {
+        margin-top: 1dvh;
+    }
+
+    #bdr8 {
+        margin-top: 4vh;
+        height: 1dvh;
+        background-color: rgb(95, 106, 106);
+    }
+
+    #img9 {
+        display: none;
+        height: 100%;
+        width: 24%;
+        background-color: #0062FF;
+    }
+
+    #p4 {
+        height: fit-content;
+        width: 100%;
+        margin-top: 2vh;
+        /* background-color: rgba(78, 36, 182, 0.674); */
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: space-between;
+    }
+
+    #img10 {
+        position: relative;
+        height: 40dvh;
+        width: 100%;
+        background-image: url(ce-04.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+    #over10 {
+        position: absolute;
+        bottom: 0%;
+        height: 15dvh;
+        width: 100%;
+        background-color: rgba(28, 27, 27, 0.364);
+        color: white;
+    }
+
+    #over10-item {
+        width: 95%;
+        justify-self: center;
+    }
+
+    #over10-item h2 {
+        margin-top: 2dvh;
+    }
+
+    #over10-item h3 {
+        margin-top: 1dvh;
+    }
+
+    #bdr10 {
+        margin-top: 4vh;
+        height: 1dvh;
+        background-color: rgb(95, 106, 106);
+    }
+
+    #img11 {
+        position: relative;
+        height: 40dvh;
+        width: 100%;
+        background-image: url(f-450.avif);
+        background-position: center;
+        background-size: cover;
+    }
+
+    #over11 {
+        position: absolute;
+        bottom: 0%;
+        height: 15dvh;
+        width: 100%;
+        background-color: rgba(28, 27, 27, 0.364);
+        color: white;
+    }
+
+    #over11-item {
+        width: 95%;
+        justify-self: center;
+    }
+
+    #over11-item h2 {
+        margin-top: 2dvh;
+    }
+
+    #over11-item h3 {
+        margin-top: 1dvh;
+    }
+
+    #bdr11 {
+        margin-top: 4vh;
+        height: 1dvh;
+        background-color: rgb(95, 106, 106);
+    }
+
+    #p5 {
+        height: fit-content;
+        width: 100%;
+        margin-top: 5dvh;
+        /* background-color: rgba(242, 13, 204, 0.674); */
+    }
+
+    #img12 {
+        position: relative;
+        height: 40dvh;
+        width: 100%;
+        background-image: url(bmwcafe.avif);
+        background-position: center;
+        background-size: cover;
+    }
+
+    #over12 {
+        position: absolute;
+        bottom: 0%;
+        height: 15dvh;
+        width: 100%;
+        background-color: rgba(28, 27, 27, 0.364);
+        color: white;
+    }
+
+    #over12-item {
+        width: 95%;
+        justify-self: center;
+    }
+
+    #over12-item h2 {
+        margin-top: 2dvh;
+    }
+
+    #over12-item h3 {
+        margin-top: 1dvh;
+    }
+
+    #bdr12 {
+        margin-top: 4vh;
+        height: 1dvh;
+        background-color: rgb(95, 106, 106);
+    }
+
+    #bottom {
+        height: fit-content;
+        width: 100%;
+        margin-top: 2vh;
+        /* background-color: antiquewhite; */
+        display: flex;
+        justify-content: center;
+    }
+
+    #bottom button {
+        height: 5vh;
+        width: 30dvw;
+        font-size: large;
+        font-weight: 600;
+        background-color: #141517;
+        color: white;
+        margin-top: 5vh;
+    }
+
+    #bottom button:hover {
+        background-color: #0062FF;
+        border: 2px solid rgb(28, 27, 27);
+        color: white;
+        transition: ease 1s;
+    }
+
+    #top {
+        height: fit-content;
+        width: 100%;
+        /* background-color: darksalmon; */
+        font-size: x-large;
+        font-weight: 500;
+        display: flex;
+        justify-content: center;
+        margin-top: 4dvh;
+        color: white;
+    }
+
+    #top a {
+        text-decoration: none;
+        font-style: normal;
+        font-weight: 500;
+        color: white;
+        transition: 1s ease;
+    }
+
+    #top a:hover {
+        font-weight: 700;
+    }
+
+    #footer {
+        height: 50dvh;
+        width: 100%;
+        margin-top: 7vh;
+        background-color: #F2F2F2;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    #left-footer {
+        height: 40%;
+        width: 100%;
+    }
+
+
+
+    #f-btn {
+        justify-content: center;
+        align-items: center;
+        height: 7dvh;
+        width: 40dvw;
+        display: flex;
+        background-color: #16171A;
+        font-size: medium;
+        font-weight: 700;
+        margin-top: 8dvh;
+        margin-left: 1dvw;
+        color: white;
+        padding: 5px;
+        gap: 3px;
+        padding-inline: 5px;
+    }
+
+    #f-btn:hover {
+        background-color: #0062FF;
+    }
+
+    #mdhead {
+        margin-left: 1dvw;
+        letter-spacing: 1px;
+    }
+
+    #iconapp {
+        width: 100%;
+        font-size: medium;
+        margin-left: 1dvw;
+        margin-top: 4dvh;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-evenly;
+        color: black;
+        gap: 6px;
+    }
+
+    #iconapp i:hover {
+        font-weight: 800;
+    }
+
+    #right-footer {
+        margin-top: 3dvh;
+        height: fit-content;
+        width: 100%;
+        /* background-color: darkkhaki; */
+        display: flex;
+        font-size: large;
+        justify-content: space-between;
+        line-height: 3dvh;
+    }
+
+    #right-footer p:hover {
+        font-weight: 700;
+    }
+
+    #c1 {
+        width: 49%;
+        /* background-color: darkgreen; */
+        color: black;
+    }
+
+    #c2 {
+        width: 49%;
+        /* background-color: fuchsia; */
+        color: black;
+    }
+
+    #btmpanel {
+        background-color: #FFFFFF;
+        height: 32dvh;
+        /* background-color: aqua; */
+        color: rgb(48, 46, 46);
+    }
+
+    #btmpanel h2 {
+        padding-top: 10dvh;
+        font-family: cursive;
+        font-size: 65px;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    #btmp {
+        text-align: center;
+        font-size: xx-large;
+        font-family: fantasy;
+        font-weight: 100;
+    }
+}
