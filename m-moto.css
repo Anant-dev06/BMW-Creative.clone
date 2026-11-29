@@ -66,6 +66,10 @@ body {
     /* color: white; */
 }
 
+#menu {
+    display: none;
+}
+
 #nav-right {
     height: 100%;
     width: 70%;
@@ -447,6 +451,11 @@ body {
     background-size: cover;
 }
 
+#trophy-image-M {
+    display: none;
+
+}
+
 #lego-area {
     height: 50vh;
     width: 100%;
@@ -681,10 +690,780 @@ body {
     font-size: large;
 }
 
+#bottom-foot {
+    width: 100%;
+}
+
 #bottom-foot i {
     color: white;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    margin-top: 8vh;
+    margin-top: 10dvh;
     font-size: large;
+    margin-left: 80dvw;
+}
 
+@media (max-width: 700px) {
+
+    #nav {
+        height: 10vh;
+        width: 96%;
+        justify-self: center;
+        margin-top: 20px;
+        /* position: relative; */
+    }
+
+    #nav-content {
+        display: flex;
+        justify-content: space-between;
+        height: 100%;
+        width: 100%;
+        background-color: #252525;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.426);
+    }
+
+    #nav-content:hover {
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    #nav-left {
+        height: 100%;
+        width: 30%;
+        /* background-color: antiquewhite; */
+        display: flex;
+        align-items: center;
+        margin-left: 10px;
+        border: 2px;
+        color: white;
+    }
+
+    #nav-left img {
+        height: 60%;
+        width: auto;
+        margin-left: 10px;
+
+    }
+
+    #bmw-nrml {
+        display: none;
+    }
+
+    #nav-left h2 {
+
+        border-left: 3px solid white;
+        margin-left: 10px;
+        padding-left: 10px;
+        font-size: small;
+        /* color: white; */
+    }
+
+    #nav-right {
+        display: none;
+        height: 100%;
+        width: 70%;
+
+        justify-content: center;
+        justify-content: space-evenly;
+        align-items: center;
+        /* background-color: blueviolet; */
+        margin-right: 10px;
+        color: white;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    #menu {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        width: 10%;
+        margin-right: 10px;
+    }
+
+    #menu i {
+        font-size: x-large;
+        font-weight: 700;
+        color: white;
+    }
+
+    #nav-right h2 {
+        display: none;
+        font-size: large;
+        font-weight: 400;
+    }
+
+    #nav-right h2:hover {
+        color: cornflowerblue;
+    }
+
+    #nav-right h2 i {
+        font-weight: 200;
+    }
+
+    #nav-right i {
+        font-size: larger;
+        font-weight: 900;
+    }
+
+    #after-nav {
+        height: fit-content;
+        width: 100%;
+        /* background-color: azure; */
+        margin-top: 5dvh;
+        margin-left: 6%;
+    }
+
+    #after-nav h3 {
+        font-size: x-large;
+        margin-bottom: 10px;
+        font-weight: 400;
+        color: white;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    #after-nav h1 {
+        width: 50%;
+        font-size: 50px;
+        font-weight: 500;
+        color: white;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        margin-bottom: 20px;
+    }
+
+    #hero {
+        height: 30dvh;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    #hero img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+        display: block;
+    }
+
+    #after-hero {
+        height: fit-content;
+        width: fit-content;
+        color: white;
+        /* background-color: antiquewhite; */
+        margin-top: 20px;
+        margin-left: 25%;
+        font-size: medium;
+        font-weight: initial;
+        font-family: initial;
+    }
+
+    #para-box {
+        height: fit-content;
+        width: fit-content;
+        margin-top: 5vh;
+        margin-bottom: 5dvh;
+        margin-left: 7vw;
+        margin-right: 7vw;
+        font-size: large;
+        line-height: 25px;
+    }
+
+    #para-box p {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight: 400;
+        color: white;
+    }
+
+    #race-scroll {
+        height: fit-content;
+        width: 100%;
+        /* background-color: darkblue; */
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    #race-para {
+        height: 100%;
+        width: fit-content;
+        /* background-color: darkgrey; */
+        color: white;
+        margin-top: 5dvh;
+        margin-left: 5vw;
+        font-size: large;
+        font-weight: 100;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    #race-image {
+        padding: 15px;
+        height: 70vh;
+        width: 100%;
+        /* background-color: rgb(54, 104, 54); */
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+    }
+
+    #mbk-box1 {
+        height: 100dvh;
+        width: 100%;
+        background-image: url("resources/mbk-box-1.jpg");
+        background-position: center;
+        background-size: cover;
+        background-attachment: fixed;
+
+    }
+
+    #car1 {
+        height: 100%;
+        width: 100%;
+        /* border: 3px solid black; */
+        background-image: url(car1.jpg);
+        background-position: top;
+        background-size: cover;
+        position: relative;
+    }
+
+    #overlay1 {
+        position: absolute;
+        height: fit-content;
+        width: 100%;
+        font-size: x-large;
+        color: white;
+        bottom: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    #overlay1 h2 {
+        font-size: larger;
+        margin-top: 3vh;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        margin-bottom: 1vh;
+    }
+
+
+    #car2 {
+        display: none;
+    }
+
+
+    #section2 {
+        height: 100%;
+        width: 90vw;
+        margin-top: 10vh;
+        align-self: center;
+        justify-self: center;
+    }
+
+    #first-para {
+        height: auto;
+        width: auto;
+        font-size: large;
+        line-height: 4vh;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: white;
+    }
+
+    #chair-para {
+        height: auto;
+        width: auto;
+        margin-top: 2vh;
+        color: rgb(236, 222, 222);
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    #chair-para h5 {
+        color: rgb(202, 211, 222);
+    }
+
+    #team-para {
+        width: 95%;
+        height: auto;
+        margin-top: 5vh;
+    }
+
+    #team-para h2 {
+        color: rgb(248, 248, 248);
+        margin-bottom: 3vh;
+        font-size: xx-large;
+        font-weight: 500;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    #team-para p {
+        color: rgb(255, 255, 255);
+        font-size: 16px;
+        font-weight: 500;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    #driver {
+        height: fit-content;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 7vh;
+    }
+
+    #L-image {
+        height: 30dvh;
+        width: 100%;
+    }
+
+    #D-image {
+        height: 100%;
+        width: 100%;
+        background-image: url("driver.avif");
+        background-position: center;
+        background-size: cover;
+    }
+
+    #R-para {
+        height: auto;
+        width: 97%;
+        margin-left: 1dvw;
+        margin-top: 2dvh;
+    }
+
+    #R-para h2 {
+        color: white;
+        font-size: x-large;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        margin-bottom: 2vh;
+    }
+
+    #R-para h3 {
+        margin-bottom: 1vh;
+        color: white;
+        font-size: large;
+        line-height: 3dvh;
+        font-weight: 200;
+    }
+
+    #icon {
+        display: block;
+        color: white;
+        font-size: larger;
+        font-weight: 800;
+        margin-top: 3dvh;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    #trophy {
+        height: fit-content;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 10dvh;
+        margin-bottom: 10vh;
+    }
+
+    #trophy-image {
+        display: none;
+        height: 30dvh;
+        width: 100%;
+        margin-left: 10vw;
+    }
+
+
+    #t-image {
+        height: auto;
+        width: 100%;
+        background-image: url("trophy-image.webp");
+        background-position: center;
+        background-size: cover;
+    }
+
+    #trophy-image-M {
+        display: block;
+        height: 30dvh;
+        width: 100%;
+    }
+
+
+    #t-image-M {
+        display: flex;
+        height: 100%;
+        width: 100%;
+        background-image: url("trophy-image.webp");
+        background-position: center;
+        background-size: cover;
+    }
+
+    #trophy-para {
+        height: fit-content;
+        width: 100%;
+        margin-top: 2dvh;
+        background-color: #252525;
+    }
+
+    #trophy-para h2 {
+        color: white;
+        font-size: x-large;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        margin-bottom: 2vh;
+    }
+
+    #trophy-para h3 {
+        margin-bottom: 1vh;
+        color: white;
+        font-size: large;
+        line-height: 3dvh;
+        font-weight: 200;
+    }
+
+    #image-grp {
+        --full: 90vw;
+        --gap: 6px;
+        --col: calc((var(--full) - var(--gap)) / 2);
+        --tall: calc(var(--col) * 110 / 111);
+        --short: calc(var(--col) * 71 / 111);
+        --wide: calc(var(--full) * 128 / 228);
+
+        display: flex;
+        flex-direction: row;
+        gap: var(--gap);
+        position: relative;
+        width: var(--full);
+        height: auto;
+        margin: 0 auto;
+        padding-top: 15vw;
+        /* space for the heading */
+    }
+
+    #left-grp,
+    #right-grp {
+        display: flex;
+        flex-direction: column;
+        width: var(--col);
+        height: auto;
+    }
+
+    #left-grp h2 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        margin: 0;
+        font-size: 8.5vw;
+        font-weight: 300;
+        line-height: 1.2;
+    }
+
+    #left-grill,
+    #left-bottom-grill,
+    #first-image,
+    #third-image {
+        width: 100%;
+        margin: 0;
+    }
+
+    /* left column */
+    #left-grill {
+        height: var(--short);
+        margin-top: calc(var(--tall) - var(--short));
+        background-position: center;
+        object-position: top;
+    }
+
+    #left-bottom-grill {
+        height: var(--tall);
+        margin-top: calc(var(--wide) + var(--gap) * 2);
+        background-position: left;
+    }
+
+    /* right column */
+    #first-image {
+        height: var(--tall);
+        background-position: left;
+    }
+
+    #second-image {
+        position: relative;
+        right: calc(var(--col) + var(--gap));
+        /* pull into left column */
+        width: var(--full);
+        height: var(--wide);
+        margin: var(--gap) 0;
+        background-position: center;
+    }
+
+    #third-image {
+        height: var(--short);
+        background-position: center;
+    }
+
+    #lego-area {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        padding: 0 7vw;
+    }
+
+    /* lets the heading, text and image be reordered together */
+    #right-legos {
+        display: contents;
+    }
+
+    #right-legos>* {
+        order: 3;
+        color: white;
+    }
+
+    #right-legos h2 {
+        order: 1;
+        margin: 0;
+        font-size: clamp(24px, 7.4vw, 44px);
+        font-weight: 300;
+        line-height: 1.3;
+        text-transform: uppercase;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    #left-legos {
+        order: 2;
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 4 / 3;
+        margin: 16px 0;
+        background-position: center;
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+
+    #right-legos h3 {
+        margin: 0;
+        font-size: clamp(15px, 4.3vw, 20px);
+        font-weight: 500;
+        line-height: 1.65;
+    }
+
+    #right-legos #r-m {
+        order: 4;
+        margin: 28px 0 0;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        font-size: clamp(15px, 4.3vw, 20px);
+        font-weight: 700;
+    }
+
+    #section3 {
+        height: 100%;
+        width: 100%;
+    }
+
+    /* block-1 */
+    #block1 {
+        display: flex;
+        flex-direction: column;
+        width: 90vw;
+        height: auto;
+        margin: 40px auto 0;
+    }
+
+    /* lets the heading, text and image be reordered together */
+    #left-block {
+        display: contents;
+    }
+
+    #left-block>* {
+        order: 3;
+    }
+
+    #left-block h2 {
+        order: 1;
+        margin: 0;
+        font-size: clamp(24px, 7.4vw, 44px);
+        font-weight: 300;
+        line-height: 1.3;
+        text-transform: uppercase;
+    }
+
+    #right-block {
+        order: 2;
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+        margin: 18px 0 24px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    #left-block h3 {
+        margin: 0;
+        font-size: clamp(15px, 4.3vw, 20px);
+        font-weight: 500;
+        line-height: 1.65;
+    }
+
+    /* "Experience more" (last item in #left-block) */
+    #left-block> :last-child {
+        margin-top: 28px;
+        font-size: clamp(15px, 4.3vw, 20px);
+        font-weight: 700;
+    }
+
+    /* block-2 */
+    #block2 {
+        display: flex;
+        flex-direction: column;
+        width: 90vw;
+        height: auto;
+        margin: 48px auto 0;
+    }
+
+    /* lets the heading, text and image be reordered together */
+    #right-block2 {
+        display: contents;
+    }
+
+    #right-block2>* {
+        order: 3;
+    }
+
+    #right-block2 h2 {
+        order: 1;
+        margin: 0;
+        font-size: clamp(24px, 7.4vw, 44px);
+        font-weight: 300;
+        line-height: 1.3;
+        text-transform: uppercase;
+    }
+
+    #left-block2 {
+        order: 2;
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+        margin: 18px 0 24px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    #right-block2 h3 {
+        margin: 0;
+        font-size: clamp(15px, 4.3vw, 20px);
+        font-weight: 500;
+        line-height: 1.65;
+    }
+
+    /* last item in #right-block2, e.g. "Experience more" */
+    #right-block2> :last-child {
+        margin-top: 28px;
+        font-size: clamp(15px, 4.3vw, 20px);
+        font-weight: 700;
+    }
+
+    #block3 {
+        display: flex;
+        flex-direction: column;
+        width: 90vw;
+        height: auto;
+        margin: 48px auto 0;
+        padding: 0;
+    }
+
+    /* lets the heading, text, button and image be reordered together */
+    #left-block3 {
+        display: contents;
+    }
+
+    #left-block3>* {
+        order: 3;
+    }
+
+    #left-block3 h2 {
+        order: 1;
+        margin: 0;
+        font-size: clamp(24px, 7.4vw, 44px);
+        font-weight: 300;
+        line-height: 1.3;
+        text-transform: uppercase;
+    }
+
+    #right-block3 {
+        order: 2;
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+        margin: 18px 0 24px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    #left-block3 h3 {
+        margin: 0;
+        padding: 0;
+        font-size: clamp(15px, 4.3vw, 20px);
+        font-weight: 500;
+        line-height: 1.65;
+    }
+
+    #left-block3 button {
+        align-self: flex-start;
+        width: 180px;
+        height: 44px;
+        margin: 28px 0 0;
+    }
+
+    #footer {
+        width: 100%;
+        margin-top: 48px;
+        padding: 0 5vw;
+        height: fit-content;
+    }
+
+    #f-lang {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 10px 24px;
+        width: 100%;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    #f-content {
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+        margin: 32px 0;
+    }
+
+    #f-content h2 {
+        margin-bottom: 8px;
+        padding-bottom: 8px;
+        font-size: 18px;
+    }
+
+    #f-content a {
+        font-size: 15px;
+        line-height: 40px;
+    }
+
+    /* stops links changing size when tapped */
+    #f-content a:hover {
+        font-size: 15px;
+    }
+
+    #bottom-foot {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        padding-bottom: 24px;
+    }
+
+    #bottom-foot i {
+        display: block;
+        margin: 0;
+        padding: 0;
+        font-size: 20px;
+        text-align: center;
+    }
 }

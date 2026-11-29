@@ -959,10 +959,6 @@ body {
 
 
 
-
-
-
-
 @media (max-width: 700px) {
     #nav-bar {
         height: fit-content;
@@ -1841,6 +1837,7 @@ body {
     }
 
     #right-footer {
+        padding: 5px;
         margin-top: 3dvh;
         height: fit-content;
         width: 100%;
@@ -1868,6 +1865,7 @@ body {
     }
 
     #btmpanel {
+        display: none;
         background-color: #FFFFFF;
         height: 32dvh;
         /* background-color: aqua; */
