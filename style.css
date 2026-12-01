@@ -1942,7 +1942,7 @@ td {
         width: auto;
         position: absolute;
         top: 25%;
-        left: -10%;
+        left: -5%;
         z-index: 100;
     }
 
@@ -1952,6 +1952,7 @@ td {
         position: absolute;
         top: 2%;
         left: 2%;
+        z-index: 1000;
     }
 
     #nav-bar {
@@ -1991,10 +1992,10 @@ td {
     }
 
     #menu-container {
-        display: block;
+        display: flex;
         height: 40dvh;
         width: 100dvw;
-        background-color: aliceblue;
+        background-color: rgb(22, 32, 40);
         padding: 20px;
         flex-wrap: wrap;
         justify-content: center;
@@ -2004,27 +2005,42 @@ td {
         transform: translatey(-100%);
     }
 
+    #mcbottom {
+        display: block;
+        color: rgb(255, 255, 255);
+        position: absolute;
+        bottom: 3%;
+        right: 2%;
+        font-size: large;
+        font-weight: 800;
+        padding: 5px;
+        border-bottom: 3px solid rgb(242, 242, 242);
+    }
+
 
     #menu-item {
         display: flex;
-        flex-direction: column;
-        align-items: center;
+        flex-wrap: wrap;
+        flex-direction: row;
+        justify-content: center;
         width: 100%;
-        height: 23dvh;
+        height: 10dvh;
         position: absolute;
-        top: 5%;
+        top: 40%;
         gap: 10px;
+        color: white;
     }
 
     #menu-close {
         display: none;
+        color: white;
     }
 
     #menu-item a {
-        font-size: 40px;
+        font-size: 25px;
         text-decoration: none;
-        color: black;
-        font-weight: 700;
+        color: rgb(255, 255, 255);
+        font-weight: 500;
     }
 
 
@@ -2508,7 +2524,7 @@ td {
 
     .f-head {
         color: white;
-        font-size: x-small;
+        font-size: small;
         letter-spacing: 1px;
         padding-left: 5px;
         font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;

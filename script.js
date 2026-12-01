@@ -213,6 +213,7 @@ let menucontainer = document.querySelector("#menu-container");
 menubtn.addEventListener("click", () => {
     menubtn.style.display = "none";
     menuclose.style.display = "block";
+    menuclose.style.color = "white";
     gsap.to(menucontainer, {
         y: 0,
         duration: 0.8,
