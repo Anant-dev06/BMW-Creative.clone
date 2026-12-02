@@ -15,9 +15,17 @@ html,
 body {
     height: 100%;
     max-width: 100vw;
-    /* background-color: #262626; */
-    background-color: #151B24;
-    /* backdrop-filter: blur(40px); */
+        background:
+                radial-gradient(ellipse at 50% 30%,
+                    rgba(38, 61, 84, 0.35) 0%,
+                    transparent 55%),
+                linear-gradient(155deg,
+                    #101b28,
+                    #080d14 75%);
+        
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            background-size: cover;
     font-family: monospace;
     font-weight: 400;
     overflow-x: hidden;
@@ -338,8 +346,11 @@ body::-webkit-scrollbar {
 }
 
 #Series {
-    height: 100%;
-    width: screen;
+    #Series {
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+        }
 }
 
 .card-head {
@@ -351,234 +362,334 @@ body::-webkit-scrollbar {
     width: fit-content;
     margin-top: 30px;
     color: #c6d0de;
-}
-
-.bmw-one {
+}.bmw-one {
     height: 70dvh;
-    width: 100dvw;
+    width: 100%;
     margin-top: 20px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    overflow: hidden;
 }
 
 .side-name {
     height: 95%;
     width: 6%;
+    flex-shrink: 0;
     background-color: #242A33;
     border-top-right-radius: 20px;
-    border-bottom-right-radius: 20px;
+    border-bottom-right-radius: 20%;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-.side-name p {
-    writing-mode: vertical-rl;
-    text-orientation: upright;
-    font-size: 55px;
-    color: white;
-    font-weight: 700;
-    cursor: default;
-}
-
-
-
 .card-section {
     position: relative;
     height: 95%;
-    width: 90%;
-    margin: 19px auto;
+    flex: 1;
+    min-width: 0;
+    margin-left: 2%;
     background-color: #151B24;
     display: flex;
     align-items: center;
+    overflow: hidden;
 }
+
 
 .main-card {
     height: 100%;
-    width: 95%;
-    margin-left: 20px;
+    width: 100%;
     min-width: 0;
-    padding: 10px 0;
-
+    padding: 10px 60px;
     box-sizing: border-box;
 
     display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    gap: 4%;
+    align-items: stretch;
+    gap: 25px;
 
     overflow-x: auto;
     overflow-y: hidden;
+
     scroll-behavior: smooth;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
 }
 
-.main-card::-webkit-scrollbar {
-    display: none;
+.main-card {
+    align-items: center;
 }
 
 .s-card {
-    height: 95%;
-    flex: 0 0 30%;
-    box-sizing: border-box;
-    background-image: linear-gradient(to top, #09203f 0%, #537895 100%);
-    position: relative;
-    overflow: hidden;
-    scroll-snap-align: start;
-    position: relative;
+    height: calc(100% - 20px);
 }
+
+.main-card::-webkit-scrollbar {
+    display: none;
+}
+/* =====================================
+   BMW DARK EDITION — MODERN CARD
+===================================== */
+
+.s-card {
+    flex: 0 0 340px;
+    min-width: 0;
+    height: calc(100% - 20px);
+    position: relative;
+    box-sizing: border-box;
+    overflow: hidden;
+    isolation: isolate;
+
+    margin: 0;
+
+    background:
+        radial-gradient(ellipse at 50% 30%, #263d54 0%, transparent 55%),
+        linear-gradient(155deg, #101b28, #080d14 75%);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+
+    scroll-snap-align: start;
+    flex-shrink: 0;
+
+    transition: border-color .4s ease, box-shadow .4s ease;
+}
+
+
+.s-card:hover {
+    border-color: rgba(64, 174, 255, 0.5);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* TOP LOGO */
 
 .s-logo {
-    height: 7%;
-    width: 10%;
     position: absolute;
-    top: 3%;
-    right: 4%;
-    z-index: 200;
+    top: 22px;
+    right: 22px;
+
+    height: 34px;
+    width: auto;
+
+    z-index: 30;
+
+    filter: brightness(0) invert(1);
+    opacity: .85;
 }
 
-/* Responsive card widths */
-@media (max-width: 900px) {
-    .s-card {
-        flex-basis: 48%;
-    }
-
-    .main-card {
-        gap: 4%;
-    }
-}
-
-@media (max-width: 600px) {
-    .s-card {
-        flex-basis: 100%;
-    }
-
-    .main-card {
-        gap: 15px;
-    }
-
-    .c-name {
-        font-size: x-large;
-    }
-
-    th,
-    td {
-        font-size: medium;
-    }
-}
-
+/* REMOVE OLD DECORATIVE SHAPE */
 
 .under {
-    height: 60%;
-    width: 150%;
-    background-color: aliceblue;
-    rotate: 25deg;
-    z-index: 1;
     position: absolute;
-    top: -30%;
-    left: -10%;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+        radial-gradient(ellipse at 50% 35%,
+            rgba(73, 153, 211, .12),
+            transparent 65%);
+
+    rotate: 0deg;
+    z-index: 0;
+    pointer-events: none;
 }
+
+/* MODEL NAME */
 
 .c-name {
-    display: block;
-    font-size: xx-large;
-    padding: 10px;
-    font-weight: 600;
-    z-index: 10;
-    /* transform: translate(45%); */
-    color: rgb(56, 54, 54);
     position: absolute;
-    top: 1%;
-    left: 2%;
+    top: 25px;
+    left: 24px;
+
+    z-index: 10;
+
+    padding: 0;
+    margin: 0;
+
+    color: #fff;
+    font-family: Arial, sans-serif;
+
+    font-size: clamp(21px, 5vw, 28px);
+    font-weight: 800;
+    letter-spacing: -1px;
 }
 
+/* CAR IMAGE */
+
 .c-img {
-    height: 32%;
-    width: auto;
     position: absolute;
-    top: 10%;
-    left: 7%;
-    z-index: 20;
-    overflow: hidden;
+
+    top: 12%;
+    left: 2%;
+
+    width: 96%;
+    height: 31%;
+
+    object-fit: contain;
+
+    z-index: 10;
+
+    filter: drop-shadow(0 20px 15px rgba(0, 0, 0, .5));
+
+    transition: transform .8s cubic-bezier(.2, .8, .2, 1);
 }
 
 .s-card:hover .c-img {
-    transform: scale(1.04);
-    transition: ease 0.6s;
+    transform: scale(1.09) translateY(-5px);
 }
 
+/* PRICE PANEL */
+
 .price {
-    height: 5dvh;
-    width: 100%;
-    background-color: #537895;
     position: absolute;
-    top: 40%;
+
+    top: 42%;
+    left: 5%;
+
+    width: 90%;
+    height: 9%;
+
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 17px;
+
+    background: rgba(255, 255, 255, .07);
+    border: 1px solid rgba(255, 255, 255, .12);
+    border-radius: 12px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    z-index: 15;
+}
+
+.price::before {
+    content: "STARTING PRICE";
+
+    color: #8da5bb;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
 }
 
 .price p {
-    font-size: xx-large;
-    font-weight: 600;
-    text-align: center;
-    padding-top: 5px;
-    color: azure;
+    margin: 0;
+    padding: 0;
+
+    color: #fff;
+    font-size: clamp(19px, 5vw, 24px);
+    font-weight: 800;
+    letter-spacing: -.5px;
 }
+
+/* SPECIFICATION TABLE */
 
 .c-table {
     position: absolute;
-    bottom: 2%;
-    height: 50%;
-    width: 100%;
+
+    left: 6%;
+    bottom: 8%;
+
+    width: 88%;
+    height: 38%;
+
+    border-collapse: collapse;
+    border-spacing: 0;
+
+    z-index: 10;
 }
 
-th {
-    width: 40%;
-    font-size: large;
+.c-table tr {
+    border-bottom: 1px solid rgba(255, 255, 255, .09);
+    transition: background .3s ease;
+}
+
+.c-table tr:last-child {
+    border-bottom: none;
+}
+
+.c-table tr:hover {
+    background: rgba(255, 255, 255, .045);
+}
+
+/* SPEC LABEL */
+
+.c-table th {
+    width: 42%;
+    padding: 9px 5px;
+
+    text-align: left;
+
+    color: #8298ac;
+    font-size: 11px;
     font-weight: 600;
-    color: aliceblue;
+    letter-spacing: .5px;
 }
 
-td {
-    width: 60%;
-    text-align: center;
-    font-size: large;
-    font-weight: 500;
-    color: #c6d0de;
+/* SPEC VALUE */
+
+.c-table td {
+    width: 58%;
+    padding: 9px 5px;
+
+    text-align: right;
+
+    color: #f2f6fa;
+    font-size: 12px;
+    font-weight: 600;
 }
+
+/* ARROW BUTTONS */
 
 .card-arrow {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
+
     z-index: 50;
+
     width: 42px;
     height: 42px;
-    border: none;
+
+    border: 1px solid rgba(255, 255, 255, .15);
     border-radius: 50%;
-    background: #09203f;
+
+    background: rgba(12, 24, 37, .9);
     color: white;
-    font-size: 22px;
+
+    font-size: 20px;
     cursor: pointer;
+
+    backdrop-filter: blur(10px);
+
+    transition: .3s ease;
 }
 
 .card-arrow:hover {
-    background: #537895;
+    background: #168bd2;
+    border-color: #168bd2;
+    transform: translateY(-50%) scale(1.1);
 }
 
 .card-arrow:disabled {
-    opacity: 0.35;
+    opacity: .3;
     cursor: not-allowed;
 }
 
 .left-arrow {
-    left: -25px;
+    left: 5px;
 }
 
 .right-arrow {
-    right: 2px;
+    right: 5px;
 }
-
 #History {
     height: 100%;
     width: 100%;
@@ -665,7 +776,7 @@ td {
     display: flex;
     flex-wrap: wrap;
     justify-self: center;
-    background-color: #151B24;
+    background-color: transparent;
 }
 
 #d-head {
@@ -700,7 +811,7 @@ td {
     display: block;
     padding: 20px;
     color: white;
-    background-color: #151B24;
+    background-color: transparent;
 }
 
 #dg-head {
