@@ -230,3 +230,47 @@ menuclose.addEventListener("click", () => {
 
     })
 })
+
+
+
+
+const footer = document.querySelector("#bmw-footer");
+
+const footerLeft = document.querySelector(".footer-left");
+const footerRight = document.querySelector(".footer-right");
+
+// Reveal footer content when it enters viewport
+const footerObserver = new IntersectionObserver((entries) => {
+
+    entries.forEach((entry) => {
+
+        if (entry.isIntersecting) {
+            footerLeft.classList.add("show");
+            footerRight.classList.add("show");
+
+            footerObserver.unobserve(entry.target);
+        }
+
+    });
+
+}, {
+    threshold: 0.15
+});
+
+footerObserver.observe(footer);
+
+
+// Automatically update copyright year
+document.querySelector("#footer-year").textContent =
+    new Date().getFullYear();
+
+
+// Back to top
+document.querySelector("#back-to-top").addEventListener("click", () => {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
