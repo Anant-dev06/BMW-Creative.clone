@@ -225,7 +225,7 @@ menuclose.addEventListener("click", () => {
     menubtn.style.display = "block";
     menuclose.style.display = "none";
     gsap.to(menucontainer, {
-        y: -300,
+        y: -400,
         duration: 0.8,
 
     })
