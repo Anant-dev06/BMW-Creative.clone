@@ -6,6 +6,11 @@
     box-sizing: border-box;
 }
 
+::selection {
+    background: #ffffff;
+    color: #0878d1;
+}
+
 html {
     overflow-x: hidden;
     overflow-y: auto;

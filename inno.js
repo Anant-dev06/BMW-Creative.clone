@@ -1,25 +1,5 @@
 
-// MOBILE NAVIGATION
 
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-
-menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-
-  menuToggle.setAttribute("aria-expanded", isOpen);
-});
-
-// CLOSE MENU AFTER CLICKING A LINK
-
-const navItems = document.querySelectorAll(".nav-links a");
-
-navItems.forEach((item) => {
-  item.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-  });
-});
 
 // SCROLL REVEAL ANIMATION
 
@@ -41,4 +21,43 @@ const observer = new IntersectionObserver(
 
 revealElements.forEach((element) => {
   observer.observe(element);
+});
+
+
+
+// LANGUAGE DROPDOWN
+
+const languageBtn = document.getElementById("languageBtn");
+const languageMenu = document.getElementById("languageMenu");
+const selectedLanguage = document.getElementById("selectedLanguage");
+
+languageBtn.addEventListener("click", () => {
+    languageMenu.classList.toggle("show");
+});
+
+// CHANGE LANGUAGE LABEL
+
+const languageOptions = document.querySelectorAll("[data-lang]");
+
+languageOptions.forEach((option) => {
+    option.addEventListener("click", () => {
+        selectedLanguage.textContent = option.dataset.lang;
+        languageMenu.classList.remove("show");
+    });
+});
+
+// CLOSE DROPDOWN WHEN CLICKING OUTSIDE
+
+document.addEventListener("click", (event) => {
+    if (!event.target.closest(".language-wrapper")) {
+        languageMenu.classList.remove("show");
+    }
+});
+
+// LIGHT / DARK THEME
+
+const themeBtn = document.getElementById("themeBtn");
+
+themeBtn.addEventListener("click", () => {
+    document.body.classList.toggle("light-theme");
 });

@@ -34,80 +34,311 @@ img {
 }
 
 /* NAVBAR */
-
 .navbar {
+    height: 13dvh;
     width: 100%;
-    height: 85px;
-    padding: 0 7%;
+    padding: 0 28px 0 9px;
+
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    background: rgba(8, 11, 16, 0.94);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    position: absolute;
-    top: 0;
-    left: 0;
+    justify-content: space-between;
+
+    background: #030405;
+    color: white;
+
+    position: relative;
     z-index: 100;
 }
 
-.logo {
-    font-size: 30px;
-    font-weight: 800;
-    letter-spacing: 2px;
-}
+/* LEFT BRAND SECTION */
 
-.logo span,
-.footer-top h2 span {
-    color: var(--blue);
-}
-
-.nav-links {
+.brand-section {
+    height: 100%;
     display: flex;
     align-items: center;
-    gap: 38px;
+    margin-left: 15px;
+    margin-top: 5px;
+    gap: 30px;
 }
 
-.nav-links a {
+/* BMW GROUP TEXT */
+
+.group-logo {
+    display: flex;
+    align-self: center;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    width: 105px;
+}
+
+#tp-lnk{
+    display: flex;
+    justify-self: center;
+    align-self: center;
+    align-items: center;
+    justify-content: space-between;
+    height: 80%;
+    width: 27dvw;
+}
+
+#tp-lnk a{
+    font-size: large;
+    font-weight: 400;
+    color: #9ca3af;
+}
+
+#tp-lnk a:hover{
+    color: darkcyan;
+    transition: ease 0.6s;
+    font-style: bold;
+}
+
+/* RIGHT CONTROLS */
+
+.nav-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* LANGUAGE BUTTON */
+
+.language-wrapper {
+    position: relative;
+}
+
+.language-btn {
+    height: 36px;
+    min-width: 65px;
+    padding: 0 13px;
+    border: 1px solid #777;
+    border-radius: 30px;
+    background: transparent;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
     font-size: 12px;
-    color: #d2d7df;
+    cursor: pointer;
     transition: 0.3s;
 }
 
-.nav-links a:hover {
-    color: #39a7ff;
+.language-btn:hover,
+.theme-btn:hover {
+    background: #25282d;
 }
 
-.nav-button {
-    border: 1px solid rgba(255, 255, 255, 0.4);
-    padding: 13px 20px;
-    font-size: 11px;
-    transition: 0.3s;
+.arrow {
+    font-size: 17px;
+    margin-top: -5px;
 }
 
-.nav-button:hover {
-    background: var(--blue);
-    border-color: var(--blue);
-}
+.language-menu {
+    position: absolute;
+    top: 45px;
+    right: 0;
+    width: 120px;
+    padding: 7px;
+    background: #171a1f;
+    border: 1px solid #454545;
+    border-radius: 10px;
 
-.menu-toggle {
     display: none;
-    background: none;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.language-menu.show {
+    display: flex;
+}
+
+.language-menu button {
     border: none;
+    padding: 10px;
+    background: transparent;
+    color: white;
+    text-align: left;
+    border-radius: 5px;
     cursor: pointer;
 }
 
-.menu-toggle span {
-    display: block;
-    width: 26px;
-    height: 2px;
-    margin: 6px;
-    background: white;
+.language-menu button:hover {
+    background: #303640;
+}
+
+/* THEME BUTTON */
+
+.theme-btn {
+    height: 36px;
+    width: 65px;
+    border: 1px solid #777;
+    border-radius: 30px;
+    background: transparent;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.moon {
+    height: 25px;
+    width: 25px;
+    background: #ddd;
+    color: #222;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.sun {
+    font-size: 22px;
+}
+
+/* DEMO PAGE */
+
+.page-content {
+    min-height: calc(100vh - 65px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.page-content h1 {
+    font-size: clamp(40px, 8vw, 90px);
+    letter-spacing: 5px;
+}
+
+.page-content p {
+    color: #9ca3af;
+}
+
+/* LIGHT THEME */
+
+body.light-theme {
+    background: #f1f2f4;
+    color: #111;
+}
+
+body.light-theme .navbar {
+    background: #fff;
+    color: #111;
+    border-bottom: 1px solid #ddd;
+}
+
+body.light-theme .group-logo,
+body.light-theme .rr-name,
+body.light-theme .rr-caption {
+    color: #111;
+}
+
+body.light-theme .language-btn,
+body.light-theme .theme-btn {
+    color: #111;
+    border-color: #777;
+}
+
+body.light-theme .language-menu {
+    background: #fff;
+    border-color: #ddd;
+}
+
+body.light-theme .language-menu button {
+    color: #111;
+}
+
+body.light-theme .language-menu button:hover {
+    background: #e5e7eb;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .navbar {
+        height: 60px;
+        padding: 0 12px;
+    }
+
+    .brand-section {
+        gap: 13px;
+    }
+
+    .group-logo {
+        font-size: 17px;
+        width: 76px;
+    }
+
+    .bmw-logo {
+        height: 33px;
+        width: 33px;
+    }
+
+    .bmw-quadrants {
+        height: 19px;
+        width: 19px;
+    }
+
+    .mini-wings span {
+        width: 12px;
+    }
+
+    .mini-wings strong {
+        width: 32px;
+        font-size: 8px;
+    }
+
+    .rr-brand {
+        display: none;
+    }
+
+    .language-btn {
+        min-width: 55px;
+        height: 32px;
+        padding: 0 8px;
+    }
+
+    .theme-btn {
+        height: 32px;
+        width: 57px;
+    }
+
+    .page-content {
+        min-height: calc(100vh - 60px);
+    }
+}
+
+@media (max-width: 380px) {
+    .brand-section {
+        gap: 9px;
+    }
+
+    .group-logo {
+        width: 67px;
+        font-size: 15px;
+    }
+
+    .theme-btn {
+        width: 48px;
+    }
 }
 
 /* HERO */
 
 .hero {
-    min-height: 100vh;
+    height: 90dvh;
     width: 100%;
     position: relative;
     display: flex;
@@ -116,7 +347,7 @@ img {
     background:
         linear-gradient(90deg, rgba(5, 8, 13, 0.94), rgba(5, 8, 13, 0.45), rgba(5, 8, 13, 0.05)),
         linear-gradient(0deg, rgba(5, 8, 13, 0.65), transparent 45%),
-        url("https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=2200&q=90") center/cover no-repeat;
+        url("resources/inno-hero.jpeg") center/cover no-repeat;
 }
 
 .hero-content {
@@ -154,7 +385,7 @@ img {
 .primary-button {
     display: inline-block;
     padding: 16px 25px;
-    background: var(--blue);
+    background: blue;
     font-size: 12px;
     font-weight: 600;
     transition: 0.3s;
@@ -168,7 +399,7 @@ img {
 .hero-bottom {
     position: absolute;
     bottom: 35px;
-    left: 10%;
+    left: 50%;
     right: 10%;
     display: flex;
     justify-content: space-between;
