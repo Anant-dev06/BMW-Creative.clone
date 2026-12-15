@@ -628,45 +628,265 @@ body.light-theme .language-menu button:hover {
 }
 
 /* FOOTER */
-
-.footer {
-    padding: 70px 10% 25px;
-    background: #101722;
+.demo-content {
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
 }
+
+.demo-content h1 {
+    font-size: clamp(28px, 5vw, 65px);
+    letter-spacing: 3px;
+}
+
+.demo-content p {
+    color: #999;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+
+.bmw-footer {
+    width: 100%;
+    background: #080a0d;
+    padding: 75px 7% 25px;
+    border-top: 1px solid #252a30;
+}
+
+/* TOP SECTION */
 
 .footer-top {
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 25px;
-    padding-bottom: 60px;
+    gap: 70px;
+    padding-bottom: 65px;
 }
 
-.footer-top h2 {
-    font-size: 55px;
-    font-weight: 800;
+.footer-brand {
+    max-width: 270px;
 }
 
-.footer-top p,
-.back-top {
-    font-size: 10px;
+.bmw-logo {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: #080a0d;
+}
+
+.bmw-logo img{
+    height: 100%;
+    width: auto;
+    object-position: center;
+    object-fit: cover;
+}
+
+
+.footer-brand h2 {
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-top: 25px;
+}
+
+.footer-brand p {
+    font-size: 12px;
+    line-height: 2;
+    color: #858b93;
+    margin-top: 15px;
+}
+
+/* LINKS */
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 65px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.footer-column h3 {
+    font-size: 12px;
     letter-spacing: 2px;
-    color: #aeb8c5;
+    color: #0878d1;
+    margin-bottom: 10px;
 }
 
-.back-top {
-    border-bottom: 1px solid var(--blue);
-    padding-bottom: 8px;
+.footer-column a {
+    text-decoration: none;
+    color: #a5aab1;
+    font-size: 12px;
+    transition: 0.3s;
+    width: fit-content;
 }
 
-.footer-bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
-    padding-top: 25px;
+.footer-column a:hover {
+    color: white;
+    transform: translateX(5px);
+}
+
+/* MIDDLE SECTION */
+
+.footer-middle {
+    border-top: 1px solid #252a30;
+    border-bottom: 1px solid #252a30;
+    padding: 35px 0;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.footer-middle h3 {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.footer-middle p {
+    color: #858b93;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-links a {
+    height: 40px;
+    width: 40px;
+    border: 1px solid #343a42;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #ccc;
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.social-links i{
+    color: white;
+    font-size: large;
+}
+
+.social-links a:hover {
+    background: #0878d1;
+    border-color: #0878d1;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* BOTTOM SECTION */
+
+.footer-bottom {
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     gap: 20px;
-    color: #7f8a98;
+}
+
+.footer-bottom p {
+    font-size: 9px;
+    color: #777e87;
+    letter-spacing: 1px;
+}
+
+.bottom-links {
+    display: flex;
+    gap: 25px;
+}
+
+.bottom-links a {
+    color: #858b93;
+    text-decoration: none;
     font-size: 10px;
+    transition: 0.3s;
+}
+
+.bottom-links a:hover {
+    color: white;
+}
+
+#backToTop {
+    border: none;
+    background: transparent;
+    color: white;
+    font-family: inherit;
+    font-size: 10px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    color: #0878d1;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .footer-top {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .footer-links {
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .bmw-footer {
+        padding: 50px 7% 25px;
+    }
+
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 20px;
+    }
+
+    .footer-middle {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .bottom-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .footer-brand h2 {
+        font-size: 18px;
+    }
 }
 
 /* SCROLL ANIMATION */

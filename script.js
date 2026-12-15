@@ -205,31 +205,36 @@ timelineItems.forEach(item => {
 
 //menu animation part
 
-let menubtn = document.querySelector("#menu-btn");
-let menuclose = document.querySelector("#menu-close");
-let menubox = document.querySelector("#menu-box");
-let menucontainer = document.querySelector("#menu-container");
+const menuBtn = document.getElementById("menu-btn");
+const menuClose = document.getElementById("menu-close");
+const menuBox = document.getElementById("menu-box");
+const menuLinks = document.querySelectorAll("#menu-item a");
 
-menubtn.addEventListener("click", () => {
-    menubtn.style.display = "none";
-    menuclose.style.display = "block";
-    menuclose.style.color = "white";
-    gsap.to(menucontainer, {
-        y: 0,
-        duration: 0.8,
-        opacity: 1
-    })
-})
+function openMenu() {
+    menuBox.classList.add("active");
+    menuBtn.setAttribute("aria-expanded", "true");
+    document.body.style.overflow = "hidden";
+}
 
-menuclose.addEventListener("click", () => {
-    menubtn.style.display = "block";
-    menuclose.style.display = "none";
-    gsap.to(menucontainer, {
-        y: -400,
-        duration: 0.8,
+function closeMenu() {
+    menuBox.classList.remove("active");
+    menuBtn.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = "";
+}
 
-    })
-})
+menuBtn.addEventListener("click", openMenu);
+menuClose.addEventListener("click", closeMenu);
+
+menuLinks.forEach(link => {
+    link.addEventListener("click", closeMenu);
+});
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        closeMenu();
+    }
+});
+
 
 
 
