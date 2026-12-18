@@ -550,14 +550,16 @@ body::-webkit-scrollbar {
 
     #content {
         height: auto;
-        min-height: 100svh;
+        width: 100dvw;
         padding-bottom: 35px;
         overflow: hidden;
         display: flex;
         flex-direction: column;
+        position: relative;
     }
 
     #top-tilt {
+        display: none;
         clip-path: polygon(0 0, 100% 0, 100% 43%, 0 55%);
     }
 
@@ -571,7 +573,9 @@ body::-webkit-scrollbar {
     }
 
     #logo {
-        height: 53px;
+        height: 60px;
+        margin-top: 10px;
+        margin-left: -2px;
     }
 
     #nav-item {
@@ -579,32 +583,63 @@ body::-webkit-scrollbar {
     }
 
     #menu-btn {
-        display: flex;
+        display: block;
+        color: wheat;
     }
 
+        #menu-box {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100vh;
+            z-index: 9999;
+    
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-100%);
+    
+            transition: all 0.6s ease;
+        }
+    
+        #menu-box.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
     #m3 {
-        top: 30%;
+        top: 44%;
         right: 0;
         font-size: 45vw;
     }
 
+    #hero-mount{
+        position: absolute;
+        bottom: 10%;
+    }
+
     #hero-detail {
-        position: relative;
-        top: auto;
-        left: auto;
+        position: absolute;
+        top: 8%;
+        left: 4%;
         width: 88%;
         max-width: none;
-        margin: 125px auto 0;
+        margin: 25px auto 0;
         order: 1;
     }
 
+    .eyebrow{
+        margin-left: 10px;
+    }
+
     #hero-detail h1 {
-        font-size: clamp(85px, 24vw, 130px);
+        font-size: clamp(60px, 15vw, 80px);
     }
 
     #hero-detail h2 {
-        font-size: clamp(21px, 6vw, 30px);
+        font-size: clamp(15px, 4vw, 20px);
         letter-spacing: 2px;
+        color: #c2cfe0;
     }
 
     #detail-para {
@@ -635,12 +670,13 @@ body::-webkit-scrollbar {
     #hero-over {
         width: 100%;
         height: 100%;
+        position: absolute;
+        top: 120%;
     }
 
     #h-bottom {
-        position: relative;
-        left: auto;
-        bottom: auto;
+        position: absolute;
+        bottom:2%;
         width: 88%;
         margin: 0 auto 25px;
         order: 3;
@@ -649,19 +685,23 @@ body::-webkit-scrollbar {
     #specifications {
         position: relative;
         right: auto;
-        bottom: auto;
+        bottom: -20%;
         width: 88%;
         margin: 0 auto;
         order: 4;
     }
 
     .spec-heading {
+        display: none;
         font-size: 8px;
+        position: absolute;
+        top: 15dvh;
     }
 
     #sp-det {
-        grid-template-columns: repeat(3, 1fr);
         row-gap: 22px;
+        position: absolute;
+        top: 40dvh;
     }
 
     .spec-item strong {
@@ -1751,240 +1791,6 @@ body::-webkit-scrollbar {
 /* Small mobile phones */
 @media (max-width: 480px) {
 
-    /* hero part */
-    #center {
-        height: 100%;
-        width: 100%;
-        position: relative;
-        cursor: default;
-    }
-
-    #content {
-        height: 100dvh;
-        width: 100dvw;
-        position: relative;
-        border: 1px solid transparent;
-        overflow: hidden;
-    }
-
-    #hero-mount {
-        height: 100%;
-        width: 100%;
-        opacity: 4%;
-        object-fit: cover;
-        object-position: center;
-    }
-
-    #side-tilt {
-        display: none;
-    }
-
-    #top-tilt {
-        /* display: none; */
-        height: 190dvh;
-        width: 130dvw;
-        background-color: #c6d0de;
-        position: absolute;
-        top: -85%;
-        left: -50%;
-        rotate: 120deg;
-    }
-
-    #hero-over {
-        /* Hero image */
-        height: 65dvh;
-        width: auto;
-        position: absolute;
-        top: 25%;
-        left: -5%;
-        z-index: 100;
-    }
-
-    #logo {
-        height: 10dvh;
-        width: auto;
-        position: absolute;
-        top: 2%;
-        left: 2%;
-        z-index: 1000;
-    }
-
-    #nav-bar {
-        display: block;
-        height: 6dvh;
-        width: 12dvw;
-        position: absolute;
-        top: 1%;
-        right: 2%;
-    }
-
-    #nav-item {
-        display: none;
-    }
-
-    #menu {
-        height: 100%;
-        width: 100%;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-    #menu i {
-        font-size: 35px;
-        color: black;
-        z-index: 250;
-    }
-
-    #menu-box {
-        display: block;
-        height: 100dvh;
-        width: 100dvw;
-        background-color: #00010243;
-
-        z-index: 400;
-    }
-
-    #menu-container {
-        display: flex;
-        height: 40dvh;
-        width: 100dvw;
-        background-color: rgb(22, 32, 40);
-        padding: 20px;
-        flex-wrap: wrap;
-        justify-content: center;
-        position: absolute;
-        top: 0%;
-        z-index: 200;
-        transform: translatey(-100%);
-    }
-
-    #mcbottom {
-        display: block;
-        color: rgb(255, 255, 255);
-        position: absolute;
-        bottom: 3%;
-        right: 2%;
-        font-size: large;
-        font-weight: 800;
-        padding: 5px;
-        border-bottom: 3px solid rgb(242, 242, 242);
-    }
-
-
-    #menu-item {
-        display: flex;
-        flex-wrap: wrap;
-        flex-direction: row;
-        justify-content: center;
-        width: 100%;
-        height: 10dvh;
-        position: absolute;
-        top: 40%;
-        gap: 10px;
-        color: white;
-    }
-
-    #menu-close {
-        display: none;
-        color: white;
-    }
-
-    #menu-item a {
-        font-size: 25px;
-        text-decoration: none;
-        color: rgb(255, 255, 255);
-        font-weight: 500;
-    }
-
-
-    #hero-detail {
-        position: absolute;
-        left: 1%;
-        top: 12%;
-        height: 60dvh;
-        width: 90dvw;
-        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-        color: #3d4a5b;
-    }
-
-    #m3 {
-        display: none;
-
-    }
-
-    #hero-detail h1 {
-        font-size: 80px;
-        letter-spacing: 8px;
-        font-weight: 600;
-    }
-
-    #hero-detail h2 {
-        font-size: 30px;
-        letter-spacing: 5px;
-        font-weight: 600;
-        margin-top: -15px;
-        padding-left: 10px;
-        color: #262626;
-    }
-
-    #detail-para {
-        height: fit-content;
-        width: 95%;
-        border-left: 5px solid rgb(98, 98, 112);
-        border-radius: 20px;
-        margin-top: 5px;
-        padding: 15px;
-        display: flex;
-        align-items: center;
-    }
-
-    #detail-para p {
-        font-size: medium;
-        font-weight: 500;
-    }
-
-    #h-bottom {
-        height: 15dvh;
-        width: 100dvw;
-        position: absolute;
-        bottom: 4%;
-        left: 2%;
-        color: #34619d;
-    }
-
-    #bottom1 {
-        font-size: 20px;
-    }
-
-    #bottom2 {
-        font-size: 20px;
-        margin-left: 10px;
-    }
-
-    #sp-det {
-        height: 7dvh;
-        width: 100dvw;
-        position: absolute;
-        right: 1%;
-        bottom: 4%;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px;
-        align-items: center;
-    }
-
-    #sp-det span {
-        font-size: medium;
-        font-weight: 600;
-        color: #5a9af5;
-        opacity: 25%;
-    }
-
-    #hrimg {
-        display: none;
-    }
 
 
 
@@ -2536,7 +2342,7 @@ td {
         display: flex;
         flex-wrap: wrap;
         justify-self: center;
-        background-color: #151B24;
+        background-color:transparent;
     }
 
     #d-head {
@@ -2571,7 +2377,7 @@ td {
         display: block;
         padding: 20px;
         color: white;
-        background-color: #151B24;
+        background-color:transparent;
     }
 
     #dg-head {
