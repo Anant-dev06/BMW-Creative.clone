@@ -1431,6 +1431,7 @@ body::-webkit-scrollbar {
 /* DARK OVERLAY */
 
 .footer-overlay {
+    height: fit-content;
     position: absolute;
     inset: 0;
     z-index: -2;
@@ -1790,9 +1791,6 @@ body::-webkit-scrollbar {
 
 /* Small mobile phones */
 @media (max-width: 480px) {
-
-
-
 
     #why {
         width: 90%;
@@ -2725,10 +2723,11 @@ td {
         }
     
         #logo {
-            height: 10dvh;
+            height: 8dvh;
             width: auto;
             position: absolute;
-            top: 2%;
+            top: -3%;
+            margin-top: -3px;
             left: 2%;
             z-index: 1000;
         }
@@ -2736,9 +2735,9 @@ td {
         #nav-bar {
             display: block;
             height: 6dvh;
-            width: 12dvw;
+            width: 100dvw;
             position: absolute;
-            top: 1%;
+            top: 3%;
             right: 2%;
         }
     
@@ -2770,11 +2769,17 @@ td {
     
             z-index: 400;
         }
+
+        #menu-btn{
+            position: absolute;
+            right: 5%;
+            top: -2%;
+        }
     
         #menu-container {
             display: flex;
             height: 40dvh;
-            width: 100dvw;
+            width: screen;
             background-color: rgb(22, 32, 40);
             padding: 20px;
             flex-wrap: wrap;
@@ -2782,7 +2787,7 @@ td {
             position: absolute;
             top: 0%;
             z-index: 200;
-            transform: translatey(-100%);
+   
         }
     
         #mcbottom {
@@ -2799,7 +2804,7 @@ td {
     
     
         #menu-item {
-            display: flex;
+            display:block;
             flex-wrap: wrap;
             flex-direction: row;
             justify-content: center;
@@ -4669,6 +4674,7 @@ td {
         /* BACKGROUND IMAGE */
     
         .footer-bg {
+            height: fit-content;
             position: absolute;
             inset: 0;
             z-index: -3;
@@ -4689,6 +4695,7 @@ td {
         /* DARK OVERLAY */
     
         .footer-overlay {
+            height: fit-content;
             position: absolute;
             inset: 0;
             z-index: -2;
@@ -4793,7 +4800,7 @@ td {
         .footer-socials {
             display: flex;
             gap: 28px;
-            margin-top: 25px;
+            margin-top: 10px;
         }
     
         .footer-socials a {
