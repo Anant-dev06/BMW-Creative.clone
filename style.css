@@ -2714,11 +2714,11 @@ td {
     
         #hero-over {
             /* Hero image */
-            height: 68dvh;
+            height: 40dvh;
             width: auto;
             position: absolute;
-            top: 23%;
-            left: -5%;
+            top: 100%;
+            left: 10%;
             z-index: 100;
         }
     
@@ -2770,6 +2770,10 @@ td {
             z-index: 400;
         }
 
+        #menu-close{
+            display: block;
+        }
+
         #menu-btn{
             position: absolute;
             right: 5%;
@@ -2778,14 +2782,13 @@ td {
     
         #menu-container {
             display: flex;
-            height: 40dvh;
-            width: screen;
+            height: 70%;
+            width: 100%;
             background-color: rgb(22, 32, 40);
             padding: 20px;
             flex-wrap: wrap;
             justify-content: center;
             position: absolute;
-            top: 0%;
             z-index: 200;
    
         }
@@ -2808,17 +2811,18 @@ td {
             flex-wrap: wrap;
             flex-direction: row;
             justify-content: center;
-            width: 100%;
+            width: 90%;
             height: 10dvh;
             position: absolute;
-            top: 40%;
+            top: 25%;
             gap: 10px;
             color: white;
         }
     
         #menu-close {
-            display: none;
+            display: block;
             color: white;
+            z-index: 300;
         }
     
         #menu-item a {
@@ -2832,7 +2836,7 @@ td {
         #hero-detail {
             position: absolute;
             left: 1%;
-            top: 12%;
+            top: -5%;
             height: 60dvh;
             width: 90dvw;
             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
@@ -2845,7 +2849,7 @@ td {
         }
     
         #hero-detail h1 {
-            font-size: 60px;
+            font-size: 40px;
             letter-spacing: 8px;
             font-weight: 600;
         }
@@ -2854,9 +2858,9 @@ td {
             font-size: 20px;
             letter-spacing: 5px;
             font-weight: 600;
-            margin-top: -10px;
+            margin-top: 2px;
             padding-left: 10px;
-            color: #262626;
+            color: #f5ecec;
         }
     
         #detail-para {
@@ -2871,25 +2875,32 @@ td {
         }
     
         #detail-para p {
-            font-size: small;
+            font-size: 10px;
             font-weight: 500;
+        }
+
+        .explore-btn{
+            height: 5dvh;
+            width: 50dvw;
+            font-size: 10px;
         }
     
         #h-bottom {
             height: 15dvh;
             width: 100dvw;
             position: absolute;
-            bottom: 5%;
+            bottom: -1%;
             left: 2%;
             color: #34619d;
+            font-size: small;
         }
     
         #bottom1 {
-            font-size: 20px;
+            font-size: 15px;
         }
     
         #bottom2 {
-            font-size: 20px;
+            font-size: 12px;
             margin-left: 10px;
         }
     
@@ -2907,7 +2918,7 @@ td {
         }
     
         #sp-det span {
-            font-size: medium;
+            font-size:x-large;
             font-weight: 600;
             color: #5a9af5;
             opacity: 25%;
