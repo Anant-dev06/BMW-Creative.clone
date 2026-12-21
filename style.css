@@ -3813,86 +3813,12 @@ td {
 }
 
 
-/* =========================================
-   LARGE LAPTOPS: 1280px - 1599px
-========================================= */
-
-@media (min-width: 1280px) and (max-width: 1599px) {
-
-    #content {
-        min-height: 750px;
-        height: 100svh;
-    }
-
-    #nav-bar {
-        height: 85px;
-        padding: 0 4%;
-    }
-
-    #logo {
-        height: 62px;
-    }
-
-    #nav-item {
-        gap: clamp(22px, 2.5vw, 38px);
-    }
-
-    #hero-detail {
-        width: 38%;
-        max-width: 500px;
-        top: 23%;
-    }
-
-    #hero-detail h1 {
-        font-size: clamp(85px, 9vw, 125px);
-    }
-
-    .car-stage {
-        width: 70%;
-        height: 75%;
-        right: -3%;
-        top: 17%;
-    }
-
-    #specifications {
-        width: 48%;
-    }
-
-    #sp-det {
-        gap: 12px;
-    }
-
-    .why-img-i {
-        width: 35vw;
-        height: 38vh;
-    }
-
-    .s-card {
-        flex-basis: 360px;
-    }
-
-    .main-card {
-        width: 90%;
-    }
-
-    .dg-card {
-        width: 30%;
-        height: 55vh;
-    }
-
-    #dg-para {
-        width: 70%;
-    }
-
-    .footer-main {
-        gap: 35px;
-    }
-}
+/* LARGE LAPTOPS */
 
 
-/* =========================================
-   DESKTOP: 1600px - 1919px
-========================================= */
+
+
+/* DESKTOP */
 
 @media (min-width: 1600px) and (max-width: 1919px) {
 
@@ -3985,9 +3911,7 @@ td {
 }
 
 
-/* =========================================
-   LARGE DESKTOP: 1920px - 2559px
-========================================= */
+/* LARGE DESKTOP */
 
 @media (min-width: 1920px) and (max-width: 2559px) {
 
@@ -4107,9 +4031,7 @@ td {
 }
 
 
-/* =========================================
-   ULTRA-WIDE DESKTOP: 2560px+
-========================================= */
+/* ULTRA-WIDE DESKTOP */
 
 @media (min-width: 2560px) {
 

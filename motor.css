@@ -927,6 +927,14 @@ body {
     width: 49%;
     /* background-color: darkgreen; */
     color: black;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+}
+
+#c1 a{
+    text-decoration: none;
+    color: black;
 }
 
 #c2 {
