@@ -2910,7 +2910,7 @@ td {
             position: absolute;
             right: 1%;
             bottom: 4%;
-            display: flex;
+            display: none;
             flex-wrap: wrap;
             justify-content: center;
             gap: 10px;
