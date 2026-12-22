@@ -89,6 +89,15 @@ img {
     color: #9ca3af;
 }
 
+.menu-box{
+    display: none;
+}
+
+.menu-container{
+    display: none;
+    width: 100dvw;
+}
+
 #tp-lnk a:hover{
     color: darkcyan;
     transition: ease 0.6s;
@@ -170,42 +179,6 @@ img {
 .language-menu button:hover {
     background: #303640;
 }
-
-/* THEME BUTTON */
-
-.theme-btn {
-    height: 36px;
-    width: 65px;
-    border: 1px solid #777;
-    border-radius: 30px;
-    background: transparent;
-    color: white;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-
-    font-size: 20px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.moon {
-    height: 25px;
-    width: 25px;
-    background: #ddd;
-    color: #222;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
-}
-
-.sun {
-    font-size: 22px;
-}
-
 /* DEMO PAGE */
 
 .page-content {
@@ -268,8 +241,12 @@ body.light-theme .language-menu button:hover {
 
 @media (max-width: 600px) {
     .navbar {
-        height: 60px;
-        padding: 0 12px;
+        height: fit-content;
+        padding: 0px;
+        display: flex;
+        flex-wrap: wrap;
+        min-width: 100dvw;
+        position: relative;
     }
 
     .brand-section {
@@ -279,6 +256,66 @@ body.light-theme .language-menu button:hover {
     .group-logo {
         font-size: 17px;
         width: 76px;
+    }
+
+    #tp-lnk{
+        display: none;
+    }
+
+    .menu-box{
+        display: block;
+        height: 4dvh;
+        width: 10dvw;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+    }
+
+    .menu-box button{
+        background-color: transparent;
+        height: 100%;
+        width: 100%;
+        border-radius: 20px;
+        border: 0.5px solid white;
+    }
+
+    .menu-box i{
+        color: white;
+        font-size: large;
+    }
+
+    .menu-container{
+        display: none;
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: center;
+        height: fit-content;
+        width: 30dvw;
+        background-color: #171a1f;
+        border-radius: 20px;
+        overflow:hidden ;
+        z-index: 200;
+        position: absolute;
+        right: 2%;
+        top: 100%;
+        padding: 10px;
+        
+    }
+
+        .menu-container.active {
+            display: flex;
+            flex-direction: column;
+        }
+
+    .menu-container a{
+        display: flex;
+        flex-wrap: wrap;
+        line-height: 30px;
+        color: rgb(255, 255, 255);
+        font-size: 15px;
+        font-weight: 500;
     }
 
     .bmw-logo {

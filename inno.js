@@ -54,21 +54,16 @@ document.addEventListener("click", (event) => {
     }
 });
 
-// LIGHT / DARK THEME
-
-const themeBtn = document.getElementById("themeBtn");
-
-themeBtn.addEventListener("click", () => {
-    document.body.classList.toggle("light-theme");
-});
 
 
-const backToTop = document.getElementById("backToTop");
 
-backToTop.addEventListener("click", () => {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
+//Menu button working
+let mnOpen = document.querySelector(".menu-box .menu-btn");
+let container = document.querySelector(".menu-container");
+if (mnOpen && container) {
+    mnOpen.addEventListener("click", () => {
+        container.classList.toggle("active");
     });
-});
+}
+
 
