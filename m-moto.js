@@ -12,3 +12,9 @@ function raf(time) {
 }
 
 requestAnimationFrame(raf);
+
+let menuBtn = document.querySelector("#clBtn");
+let mnContent = document.querySelector(".menu-content");
+menuBtn.addEventListener("Click", () => {
+    mnContent.style.display= "none";
+})
