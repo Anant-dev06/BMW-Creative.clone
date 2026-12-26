@@ -13,8 +13,33 @@ function raf(time) {
 
 requestAnimationFrame(raf);
 
-let menuBtn = document.querySelector("#clBtn");
-let mnContent = document.querySelector(".menu-content");
-menuBtn.addEventListener("Click", () => {
-    mnContent.style.display= "none";
-})
+
+
+// Menu animation
+
+const OpBtn = document.querySelector("#opBtn");
+const clBtn = document.querySelector("#clBtn");
+const navD = document.querySelector("#nav-d-h1");
+const mnBox = document.querySelector(".menu-content");
+
+OpBtn.addEventListener("click", () => {
+
+    mnBox.style.transform = "translateY(0%)";
+
+    OpBtn.style.display = "none";
+    clBtn.style.display = "block";
+
+    navD.style.display = "none";
+
+});
+
+clBtn.addEventListener("click", () => {
+
+    mnBox.style.transform = "translateY(-100%)";
+
+    OpBtn.style.display = "block";
+    clBtn.style.display = "none";
+
+    navD.style.display = "block";
+
+});
