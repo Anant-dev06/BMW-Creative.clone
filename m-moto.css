@@ -88,22 +88,15 @@ body {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
-#nav-right h2 {
-    font-size: large;
+#nav-right a {
+    font-size: x-large;
+    text-decoration: none;
+    color: white;
     font-weight: 400;
 }
 
-#nav-right h2:hover {
+#nav-right a:hover {
     color: cornflowerblue;
-}
-
-#nav-right h2 i {
-    font-weight: 200;
-}
-
-#nav-right i {
-    font-size: larger;
-    font-weight: 900;
 }
 
 #after-nav {
@@ -226,7 +219,8 @@ body {
     width: 100%;
     font-size: x-large;
     color: white;
-    bottom: 0;
+    bottom: 2%;
+    left: 2%;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
@@ -242,10 +236,11 @@ body {
     height: 100%;
     width: 45%;
     /* border: 3px solid black; */
-    background-image: url(car2.avif);
-    background-position: top;
+    background-image: url(resources/car2.jpg);
+    background-position: center;
     background-size: cover;
     margin-left: 10px;
+    position: relative;
 }
 
 #section2 {
@@ -691,7 +686,8 @@ body {
     display: block;
     font-size: medium;
     line-height: 4vh;
-    color: rgb(247, 243, 238);
+    color: rgb(247, 226, 200);
+    text-decoration: none;
 }
 
 #f-content a:hover {
@@ -701,6 +697,7 @@ body {
 
 #bottom-foot {
     width: 100%;
+    text-align: center;
 }
 
 #bottom-foot i {
@@ -708,11 +705,11 @@ body {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     margin-top: 10dvh;
     font-size: large;
-    margin-left: 80dvw;
+    text-align: center;
+    margin-bottom: 3px;
 }
 
-@media (max-width: 700px) {
-
+@media (max-width:480px) {
     #nav {
         height: 10vh;
         width: 96%;
@@ -809,6 +806,201 @@ body {
         z-index: 100;
         overflow: hidden;
         transform: translateY(-100%);
+        transition: transform 0.8s cubic-bezier(0.77, 0, 0.175, 1);
+        will-change: transform;
+    }
+
+    #opBtn,
+    #clBtn {
+        transition: opacity 0.3s ease;
+    }
+
+    #clBtn {
+        display: none;
+    }
+
+    .menu-upper {
+        height: 80%;
+        width: 100%;
+        background-color: #387be0;
+        border: 1 px solid transparent;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+        justify-content: space-evenly;
+    }
+
+    .menu-upper a {
+        font-size: xx-large;
+        font-style: none;
+        text-decoration: none;
+        color: #fff;
+    }
+
+    .menu-botter {
+        height: 20%;
+        width: 100%;
+        background-color: #303235;
+        text-align: right;
+        display: flex;
+        align-items: center;
+        justify-content: right;
+        padding: 5px;
+    }
+
+    .menu-botter p {
+        font-size: x-large;
+        color: #fff;
+        display: inline-block;
+        border-bottom: 2px solid #009ADA;
+        padding-bottom: 4px;
+    }
+
+    #nav-right h2 {
+        display: none;
+        font-size: large;
+        font-weight: 400;
+    }
+
+    #nav-right h2:hover {
+        color: cornflowerblue;
+    }
+
+    #nav-right h2 i {
+        font-weight: 200;
+    }
+
+    #nav-right i {
+        font-size: larger;
+        font-weight: 900;
+    }
+
+    #after-nav {
+        height: fit-content;
+        width: 100%;
+        /* background-color: azure; */
+        margin-top: 5dvh;
+        margin-left: 6%;
+        z-index: 100;
+    }
+
+    #after-nav h3 {
+        font-size: x-large;
+        margin-bottom: 10px;
+        font-weight: 400;
+        color: white;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    #after-nav h1 {
+        width: 50%;
+        font-size: 50px;
+        font-weight: 500;
+        color: white;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    #nav {
+        height: 10vh;
+        width: 96%;
+        justify-self: center;
+        margin-top: 0px;
+        /* position: relative; */
+    }
+
+    #nav-content {
+        display: flex;
+        justify-content: space-between;
+        height: 100%;
+        width: 100%;
+        background-color: #252525;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.426);
+        position: relative;
+        z-index: 3000;
+    }
+
+    #nav-content:hover {
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    #nav-left {
+        height: 100%;
+        width: 30%;
+        /* background-color: antiquewhite; */
+        display: flex;
+        align-items: center;
+        margin-left: 10px;
+        border: 2px;
+        color: white;
+    }
+
+    #nav-left img {
+        height: 60%;
+        width: auto;
+        margin-left: 10px;
+
+    }
+
+    #bmw-nrml {
+        display: none;
+    }
+
+    #nav-left h2 {
+
+        border-left: 3px solid white;
+        margin-left: 10px;
+        padding-left: 10px;
+        font-size: small;
+        /* color: white; */
+    }
+
+    #nav-right {
+        display: none;
+        height: 100%;
+        width: 70%;
+
+        justify-content: center;
+        justify-content: space-evenly;
+        align-items: center;
+        /* background-color: blueviolet; */
+        margin-right: 10px;
+        color: white;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    #menu {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        width: 10%;
+        margin-right: 10px;
+    }
+
+    #menu i {
+        font-size: x-large;
+        font-weight: 700;
+        color: white;
+        z-index: 1000;
+    }
+
+    .menu-content {
+        display: flex;
+        flex-wrap: wrap;
+        height: fit-content;
+        width: 100%;
+        background-color: #303235;
+        color: #fff;
+        border: 1px solid rgb(54, 54, 54);
+        position: relative;
+        z-index: 100;
+        overflow: hidden;
+        transform: translateY(-200%);
         transition: transform 0.8s cubic-bezier(0.77, 0, 0.175, 1);
         will-change: transform;
     }

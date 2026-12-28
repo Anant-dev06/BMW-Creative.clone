@@ -35,7 +35,7 @@ OpBtn.addEventListener("click", () => {
 
 clBtn.addEventListener("click", () => {
 
-    mnBox.style.transform = "translateY(-100%)";
+    mnBox.style.transform = "translateY(-200%)";
 
     OpBtn.style.display = "block";
     clBtn.style.display = "none";
