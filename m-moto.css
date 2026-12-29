@@ -906,7 +906,7 @@ body {
 @media (max-width: 700px) {
 
     #nav {
-        height: 10vh;
+        height: 10dvh;
         width: 96%;
         justify-self: center;
         margin-top: 0px;
@@ -921,7 +921,7 @@ body {
         background-color: #252525;
         box-shadow: 0 20px 40px rgba(0, 0, 0, 0.426);
         position: relative;
-        z-index: 3000;
+        z-index: 5000;
     }
 
     #nav-content:hover {
@@ -998,7 +998,7 @@ body {
         color: #fff;
         border: 1px solid rgb(54, 54, 54);
         position: relative;
-        z-index: 100;
+        z-index: 4000;
         overflow: hidden;
         transform: translateY(-200%);
         transition: transform 0.8s cubic-bezier(0.77, 0, 0.175, 1);
@@ -1185,7 +1185,7 @@ body {
         width: 100%;
         /* border: 3px solid black; */
         background-image: url(car1.jpg);
-        background-position: top;
+        background-position: center;
         background-size: cover;
         position: relative;
     }
