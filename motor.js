@@ -27,13 +27,11 @@ if (window.innerWidth > 700) {
 
     });
 }
-
 const open = document.querySelector("#menu");
 const close = document.querySelector("#menu-close");
 const mbox = document.querySelector("#lnk-box");
-const nvbk = document.querySelector("#nav-link");
+const nvbk = document.querySelector("#nav-links");
 const rn = document.querySelector("#right-nav");
-rn.classList.add("rn");
 
 open.addEventListener("click", () => {
 
@@ -44,54 +42,35 @@ open.addEventListener("click", () => {
     // Show menu
     gsap.fromTo(mbox,
         {
-            y: -400,
+            y: "-100%",
             opacity: 0
         },
         {
-            y: 0,
+            y: "0%",
             opacity: 1,
             duration: 0.8,
             ease: "power2.out"
         }
     );
-
-    // Blur background
-    gsap.to(nvbk, {
-        filter: "blur(8px)",
-        duration: 0.5
-    });
-
 });
 
 close.addEventListener("click", () => {
-    rn.style.borderTop = "none";
 
+    rn.style.borderTop = "none";
 
     // Hide menu
     gsap.to(mbox, {
-        y: -400,
+        y: "-100%",
         opacity: 0,
         duration: 0.8,
         ease: "power2.in",
         onComplete: () => {
             open.style.display = "block";
             close.style.display = "none";
-
-            gsap.set(mbox, {
-                y: -400,
-                opacity: 1
-            });
         }
     });
 
-    // Remove background blur
-    gsap.to(nvbk, {
-        filter: "blur(0px)",
-        duration: 0.5
-    });
-
 });
-
 
 const lenis = new Lenis({
     duration: 1.2,
