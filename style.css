@@ -549,7 +549,7 @@ body::-webkit-scrollbar {
 @media (max-width: 700px) {
 
     #content {
-        height: fit-content;
+        height: max-content;
         width: 100dvw;
         padding-bottom: 35px;
         overflow: hidden;
@@ -570,6 +570,7 @@ body::-webkit-scrollbar {
     #nav-bar {
         height: 75px;
         padding: 0 6%;
+        margin-top: 1dvh;
     }
 
     #logo {
@@ -671,12 +672,12 @@ body::-webkit-scrollbar {
         width: 100%;
         height: 100%;
         position: absolute;
-        top: 130%;
+        top: 110%;
     }
 
     #h-bottom {
         position: absolute;
-        bottom: 2%;
+        bottom: 1%;
         width: 88%;
         margin: 0 auto 25px;
         order: 3;
@@ -699,10 +700,9 @@ body::-webkit-scrollbar {
     }
 
     #sp-det {
-        display: none;
         row-gap: 22px;
         position: absolute;
-        top: 40dvh;
+        top: 38dvh;
     }
 
     .spec-item strong {
