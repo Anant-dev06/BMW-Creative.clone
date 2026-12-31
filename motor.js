@@ -50,7 +50,7 @@ imgs.forEach((img) => {
 
         gsap.to(border, {
             backgroundColor: "rgb(95, 106, 106)",
-            marginTop: "2dvh",
+            marginTop: "1dvh",
             duration: 0.7,
             ease: "power2.inOut"
         });

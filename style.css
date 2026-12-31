@@ -623,6 +623,7 @@ body::-webkit-scrollbar {
         position: absolute;
         top: 8%;
         left: 4%;
+        height: fit-content;
         width: 88%;
         max-width: none;
         margin: 25px auto 0;
@@ -649,7 +650,7 @@ body::-webkit-scrollbar {
     }
 
     #detail-para p {
-        font-size: 13px;
+        font-size: 12px;
         line-height: 1.7;
     }
 
@@ -677,7 +678,7 @@ body::-webkit-scrollbar {
 
     #h-bottom {
         position: absolute;
-        bottom: 1%;
+        bottom: 0%;
         width: 88%;
         margin: 0 auto 25px;
         order: 3;
@@ -700,6 +701,7 @@ body::-webkit-scrollbar {
     }
 
     #sp-det {
+        display: none;
         row-gap: 22px;
         position: absolute;
         top: 38dvh;
