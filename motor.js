@@ -1,32 +1,91 @@
 const imgs = document.querySelectorAll(".img-b");
-if (window.innerWidth > 700) {
-    imgs.forEach((img) => {
 
-        const overlay = img.querySelector(".over-b");
-        const border = img.querySelector(".bdr-b");
+imgs.forEach((img) => {
+    const overlay = img.querySelector(".over-b");
+    const border = img.querySelector(".bdr-b");
+    const para = img.querySelector(".ov-para");
 
-        img.addEventListener("mouseenter", () => {
-
-            overlay.style.height = "20dvh";
-            overlay.style.transition = "0.6s ease";
-
-            border.style.backgroundColor = "blue";
-            border.style.marginTop = "5dvh";
-            border.style.transition = "0.6s ease";
-
-        });
-
-        img.addEventListener("mouseleave", () => {
-
-            overlay.style.height = "15dvh";
-
-            border.style.backgroundColor = "rgb(95,106,106)";
-            border.style.marginTop = "2dvh";
-
-        });
-
+    // Initial state
+    gsap.set(overlay, { height: "15dvh" });
+    gsap.set(border, {
+        backgroundColor: "rgb(95, 106, 106)",
+        marginTop: "2dvh"
     });
-}
+    gsap.set(para, {
+        opacity: 0,
+        y: 15,
+        height: 0
+    });
+
+    function showContent() {
+        gsap.to(overlay, {
+            height: "25dvh",
+            duration: 0.8,
+            ease: "power3.out",
+        });
+
+        gsap.to(border, {
+            backgroundColor: "blue",
+            marginTop: "3dvh",
+            duration: 0.7,
+            ease: "power2.out"
+        });
+
+        gsap.to(para, {
+            opacity: 1,
+            y: 0,
+            height: "auto",
+            duration: 0.8,
+            ease: "power3.out"
+        });
+
+    }
+
+    function hideContent() {
+        gsap.to(overlay, {
+            height: "15dvh",
+            duration: 0.8,
+            ease: "power3.inOut"
+        });
+
+        gsap.to(border, {
+            backgroundColor: "rgb(95, 106, 106)",
+            marginTop: "2dvh",
+            duration: 0.7,
+            ease: "power2.inOut"
+        });
+
+        gsap.to(para, {
+            opacity: 0,
+            y: 15,
+            height: 0,
+            duration: 0.5,
+            ease: "power2.in"
+        });
+    }
+
+    // Desktop hover
+    if (window.matchMedia("(min-width: 701px)").matches) {
+        img.addEventListener("mouseenter", showContent);
+        img.addEventListener("mouseleave", hideContent);
+    }
+
+    // Mobile click
+    else {
+        let isActive = false;
+
+        img.addEventListener("click", () => {
+            isActive = !isActive;
+
+            if (isActive) {
+                showContent();
+            } else {
+                hideContent();
+            }
+        });
+    }
+});
+
 const open = document.querySelector("#menu");
 const close = document.querySelector("#menu-close");
 const mbox = document.querySelector("#lnk-box");
