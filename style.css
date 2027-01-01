@@ -69,6 +69,7 @@ body::-webkit-scrollbar {
         display: flex;
         align-items: center;
         justify-content: center;
+        background-color: #000002;
     }
 
     #loader video {

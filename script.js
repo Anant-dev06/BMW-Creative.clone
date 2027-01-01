@@ -61,11 +61,11 @@ if (!sessionStorage.getItem("loaderShown") && loader) {
     lenis.stop();
     document.body.style.overflow = "hidden";
 
-    if (video) video.playbackRate = 2;
+    if (video) video.playbackRate =2;
 
     window.addEventListener("load", () => {
         sessionStorage.setItem("loaderShown", "true");
-        setTimeout(hideLoader, 2500);
+        setTimeout(hideLoader, 6000);
     }, { once: true });
 } else {
     loader?.remove();
