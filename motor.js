@@ -19,7 +19,7 @@ imgs.forEach((img) => {
 
     function showContent() {
         gsap.to(overlay, {
-            height: "25dvh",
+            height: "30dvh",
             duration: 0.8,
             ease: "power3.out",
         });
@@ -50,7 +50,7 @@ imgs.forEach((img) => {
 
         gsap.to(border, {
             backgroundColor: "rgb(95, 106, 106)",
-            marginTop: "1dvh",
+            marginTop: "0dvh",
             duration: 0.7,
             ease: "power2.inOut"
         });

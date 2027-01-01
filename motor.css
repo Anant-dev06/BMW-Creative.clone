@@ -1,8 +1,6 @@
 /* CSS PART FOR MOTORRAD PAGE */
 
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
     font-family: monospace;
 }
@@ -11,11 +9,13 @@ html,
 body {
     height: 100%;
     width: 100%;
+    margin: 0;
+    padding: 0;
     background-color: #252525;
     font-family: "Nunito";
     color: white;
     background-color: #212326;
-    position: absolute;
+    position: relative;
 }
 
 
@@ -345,11 +345,15 @@ body {
     background-size: cover;
 }
 
+.img-b {
+    overflow: hidden;
+}
+
 .over-b {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     position: absolute;
     bottom: 0px;
-    height: fit-content;
+    height: 15dvh;
     width: 50%;
     background-color: white;
     color: black;
@@ -377,8 +381,8 @@ body {
     margin-top: 1dvh;
 }
 
-#bdr1 {
-    margin-top: 2dvh;
+.bdr-b {
+    margin-top: 3dvh;
     height: 1dvh;
     background-color: rgb(95, 106, 106);
 }
@@ -416,11 +420,11 @@ body {
     margin-top: 1dvh;
 }
 
-#bdr2 {
+/* #bdr2 {
     margin-top: 4vh;
     height: 1dvh;
     background-color: rgb(95, 106, 106);
-}
+} */
 
 #p2 {
     height: 56vh;
@@ -462,11 +466,11 @@ body {
     margin-top: 1dvh;
 }
 
-#bdr3 {
+/* #bdr3 {
     margin-top: 4vh;
     height: 1dvh;
     background-color: rgb(95, 106, 106);
-}
+} */
 
 #img4 {
     position: relative;
@@ -499,11 +503,11 @@ body {
     margin-top: 1dvh;
 }
 
-#bdr4 {
+/* #bdr4 {
     margin-top: 4vh;
     height: 1dvh;
     background-color: rgb(95, 106, 106);
-}
+} */
 
 #img5 {
     position: relative;
@@ -536,11 +540,11 @@ body {
     margin-top: 1dvh;
 }
 
-#bdr5 {
+/* #bdr5 {
     margin-top: 4vh;
     height: 1dvh;
     background-color: rgb(95, 106, 106);
-}
+} */
 
 #img6 {
     position: relative;
@@ -573,11 +577,12 @@ body {
     margin-top: 1dvh;
 }
 
+/* 
 #bdr6 {
     margin-top: 4vh;
     height: 1dvh;
     background-color: rgb(95, 106, 106);
-}
+} */
 
 #p3 {
     height: 56vh;
@@ -618,11 +623,11 @@ body {
     margin-top: 1dvh;
 }
 
-#bdr7 {
+/* #bdr7 {
     margin-top: 4vh;
     height: 1dvh;
     background-color: rgb(95, 106, 106);
-}
+} */
 
 #img8 {
     position: relative;
@@ -655,11 +660,11 @@ body {
     margin-top: 1dvh;
 }
 
-#bdr8 {
+/* #bdr8 {
     margin-top: 4vh;
     height: 1dvh;
     background-color: rgb(95, 106, 106);
-}
+} */
 
 #img9 {
     height: 100%;
@@ -727,11 +732,11 @@ body {
     margin-top: 1dvh;
 }
 
-#bdr10 {
+/* #bdr10 {
     margin-top: 4vh;
     height: 1dvh;
     background-color: rgb(95, 106, 106);
-}
+} */
 
 #img11 {
     position: relative;
@@ -764,11 +769,11 @@ body {
     margin-top: 1dvh;
 }
 
-#bdr11 {
+/* #bdr11 {
     margin-top: 4vh;
     height: 1dvh;
     background-color: rgb(95, 106, 106);
-}
+} */
 
 #p5 {
     height: 65dvh;
@@ -808,11 +813,11 @@ body {
     margin-top: 1dvh;
 }
 
-#bdr12 {
+/* #bdr12 {
     margin-top: 4vh;
     height: 1dvh;
     background-color: rgb(95, 106, 106);
-}
+} */
 
 #bottom {
     height: fit-content;
@@ -1095,6 +1100,7 @@ body {
     }
 
     #menu {
+        max-width: 100%;
         font-size: 32px;
         cursor: pointer;
         z-index: 1001;
@@ -1139,7 +1145,7 @@ body {
 
     #hero {
         height: 90dvh;
-        width: 100%;
+        max-width: 100%;
         /* background-color: bisque; */
         background-image: url(resources/motorrad-hero-img.jpg);
         background-position: center;
@@ -1213,7 +1219,7 @@ body {
 
     #main {
         height: 100vh;
-        width: 100%;
+        max-width: 100%;
         /* background-color: darkcyan; */
         margin-top: 1dvh;
     }
@@ -1250,40 +1256,38 @@ body {
     }
 
     #product {
-        height: fit-content;
-        width: 97vw;
+        height: max-content;
+        width: 97dvw;
         justify-self: center;
         /* background-color: bisque; */
     }
 
     #p1 {
-        height: 100%;
+        min-height: fit-content;
         width: 100%;
-        /* background-color: coral; */
         display: flex;
         flex-wrap: wrap;
-        gap: 40px;
-        /* justify-content: space-between; */
+        justify-content: space-between;
+        gap: 30px;
     }
 
     #img1 {
         position: relative;
-        height: 45%;
+        height: 45dvh;
         width: 100%;
         background-image: url(IMG-1.jpg);
         background-position: center;
         background-size: cover;
-        overflow: hidden;
         margin-top: 30px;
     }
 
     #over1 {
         font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
         position: absolute;
-        bottom: 1;
+        bottom: 0;
         height: 15dvh;
         width: 100%;
-        background-color: rgba(28, 27, 27, 0.671);
+        background-color: rgba(116, 115, 115, 0.671);
         color: white;
     }
 
@@ -1300,16 +1304,10 @@ body {
         margin-top: 1dvh;
     }
 
-    #bdr1 {
-        margin-top: 2dvh;
-        height: 1dvh;
-        background-color: rgb(95, 106, 106);
-    }
-
 
     #img2 {
         position: relative;
-        height: 40%;
+        height: 40dvh;
         width: 100%;
         background-image: url(resources/img2.jpg);
         background-position: left;
@@ -1339,12 +1337,6 @@ body {
 
     #over2-item h3 {
         margin-top: 1dvh;
-    }
-
-    #bdr2 {
-        margin-top: 2vh;
-        height: 1dvh;
-        background-color: rgb(95, 106, 106);
     }
 
     #p2 {
@@ -1389,12 +1381,6 @@ body {
         margin-top: 1dvh;
     }
 
-    #bdr3 {
-        margin-top: 4vh;
-        height: 1dvh;
-        background-color: rgb(95, 106, 106);
-    }
-
     #img4 {
         position: relative;
         height: 38dvh;
@@ -1424,12 +1410,6 @@ body {
 
     #over4-item h3 {
         margin-top: 1dvh;
-    }
-
-    #bdr4 {
-        margin-top: 4vh;
-        height: 1dvh;
-        background-color: rgb(95, 106, 106);
     }
 
     #img5 {
@@ -1463,12 +1443,6 @@ body {
         margin-top: 1dvh;
     }
 
-    #bdr5 {
-        margin-top: 4vh;
-        height: 1dvh;
-        background-color: rgb(95, 106, 106);
-    }
-
     #img6 {
         position: relative;
         height: 38dvh;
@@ -1500,11 +1474,6 @@ body {
         margin-top: 1dvh;
     }
 
-    #bdr6 {
-        margin-top: 4vh;
-        height: 1dvh;
-        background-color: rgb(95, 106, 106);
-    }
 
     #p3 {
         height: fit-content;
@@ -1547,11 +1516,6 @@ body {
         margin-top: 1dvh;
     }
 
-    #bdr7 {
-        margin-top: 4vh;
-        height: 1dvh;
-        background-color: rgb(95, 106, 106);
-    }
 
     #img8 {
         position: relative;
@@ -1584,11 +1548,6 @@ body {
         margin-top: 1dvh;
     }
 
-    #bdr8 {
-        margin-top: 4vh;
-        height: 1dvh;
-        background-color: rgb(95, 106, 106);
-    }
 
     #img9 {
         display: none;
@@ -1639,11 +1598,6 @@ body {
         margin-top: 1dvh;
     }
 
-    #bdr10 {
-        margin-top: 4vh;
-        height: 1dvh;
-        background-color: rgb(95, 106, 106);
-    }
 
     #img11 {
         position: relative;
@@ -1676,11 +1630,6 @@ body {
         margin-top: 1dvh;
     }
 
-    #bdr11 {
-        margin-top: 4vh;
-        height: 1dvh;
-        background-color: rgb(95, 106, 106);
-    }
 
     #p5 {
         height: fit-content;
@@ -1720,11 +1669,6 @@ body {
         margin-top: 1dvh;
     }
 
-    #bdr12 {
-        margin-top: 4vh;
-        height: 1dvh;
-        background-color: rgb(95, 106, 106);
-    }
 
     #bottom {
         height: fit-content;
@@ -1778,7 +1722,7 @@ body {
 
     #footer {
         height: 50dvh;
-        width: 100%;
+        max-width: 100%;
         margin-top: 7vh;
         background-color: #F2F2F2;
         display: flex;
